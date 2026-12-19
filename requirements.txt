@@ -1,0 +1,15 @@
+# GPU builds: install torch and torchvision from https://download.pytorch.org/whl/cu126
+numpy==2.4.6
+pandas==3.0.5
+matplotlib==3.11.1
+seaborn==0.13.2
+scikit-learn==1.9.0
+scikit-image==0.26.0
+pillow==12.3.0
+opencv-python==5.1.0.95
+torch==2.14.1
+torchvision==0.29.1
+ultralytics==8.4.250
+tensorboard==2.22.0
+nbconvert==7.18.0
+ipykernel==7.4.0

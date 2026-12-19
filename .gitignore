@@ -1,0 +1,16 @@
+# Datasets are downloaded with scripts/, never uploaded
+data/raw/
+data/downloads/
+data/processed/
+
+# Models and training logs
+models/*.pt
+models/*.onnx
+runs/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.claude/
