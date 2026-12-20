@@ -11,7 +11,7 @@ Recent driving-perception papers either detect objects without tracking them or 
 |---|---|---|
 | Amna Imran (Team leader) | F2024AI002 | [amna236](https://github.com/amna236) |
 | Zoya Umar (Member) | F2024AI030 | https://github.com/zoyaumar-06 |
-| Ahlam Amjad (Member) | F2024AI012 | [ahlm01] (https://github.com/ahlm01) |
+| Ahlam Amjad (Member) | F2024AI012 | (https://github.com/ahlm01) |
 | Fatir Irfan (Member) | F2024AI049 | https://github.com/fatir17866 |
 
 ## Objectives
