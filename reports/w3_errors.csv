@@ -1,0 +1,6 @@
+Sample,True label,Predicted,Confidence,Short side (px),Time
+d4f9033d-034296f9_1.jpg,car,truck,1.0,134.0,night
+cc569fa0-5fa15756_3.jpg,truck,car,1.0,50.0,night
+db1191b7-c3d3d800_0.jpg,car,person,1.0,19.0,night
+d4e4ad07-7534c443_1.jpg,car,traffic light,0.99,30.0,night
+f6156832-83248456_2.jpg,traffic light,car,0.97,20.0,dawn/dusk
