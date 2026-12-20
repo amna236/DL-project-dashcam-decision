@@ -12,6 +12,8 @@ Recent driving-perception papers either detect objects without tracking them or 
 | Amna Imran (Team leader) | F2024AI002 | [amna236](https://github.com/amna236) |
 | Zoya Umar (Member) | F2024AI030 | https://github.com/zoyaumar-06 |
 | Ahlam Amjad (Member) | F2024AI012 | [ahlm01] (https://github.com/ahlm01) |
+| Fatir Irfan (Member) | F2024AI049 | https://github.com/fatir17866 |
+
 ## Objectives
 1. Evaluate pretrained COCO YOLOv8s on the test split as the baseline (precision, recall, mAP50, mAP50-95 per class).
 2. Fine-tune YOLOv8s and improve test mAP50 by at least 10 percentage points, with day and night reported separately.
