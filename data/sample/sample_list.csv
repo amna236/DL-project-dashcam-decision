@@ -1,0 +1,31 @@
+image,folder,timeofday,weather,scene,md5,n_person,n_car,n_truck,n_traffic light
+dda6203d-f0bfe2ef,test,daytime,undefined,highway,1f4f5efcfada2a4715a1aed5f8b0b53f,0,7,0,4
+ea906b07-32b073b9,test,daytime,snowy,city street,053666253662ed619b92602aebd70f26,5,21,0,8
+e19faa8e-a7224886,test,daytime,overcast,highway,ff0a99dc2ec9abc6c0cec8d46553e2e5,0,9,1,0
+dfc86105-2b34625a,test,daytime,clear,city street,923c3ee3548baea7e69ebab7d308cd64,4,4,0,1
+cca366ff-997f0af2,test,daytime,rainy,highway,28d8a5c81a3048a15d1784c6996d5c53,0,5,0,0
+e7e7d449-9e735438,test,daytime,clear,city street,59c6bfc3c5cce84476170345165c3f92,4,9,0,2
+f1df68d9-f2993c53,test,daytime,clear,highway,c19ca06178777ef76a44580d10ac8cf8,0,7,0,0
+e7da1569-8a01762c,test,daytime,undefined,city street,89d3b497f4a1ab63e2169830aa412ef6,13,21,1,5
+cc71e83a-8c02c549,test,daytime,partly cloudy,highway,c7139dcea66502376e36295dd68d8205,0,13,0,0
+e7d23963-5575447b,test,daytime,clear,highway,96b24fd3d354e438b57de58d076bc2f4,2,1,0,0
+d69dd484-431836d5,test,daytime,undefined,residential,b96d23f84718a44fbb813e71c34750db,8,14,1,0
+ed0767c8-21a82e48,test,daytime,clear,city street,264f193d855b964cd32aa13ac29a9fed,4,4,2,1
+e8c25acd-2579dbc9,test,daytime,clear,highway,57af90e2ac4cc6b015afeff5e8760f77,2,5,2,7
+cdf2dfd2-ab2f8270,test,daytime,snowy,city street,6ec06c076d5b6f3b8f95d6dfbb53fa51,0,10,0,0
+d346be7a-a23bc64b,test,daytime,clear,highway,df4fc81e71dd76b01f0b5c34042fbe28,0,15,2,15
+e35e88cf-60a60345,test,night,clear,highway,01720be6882972b0161928663bf7cc56,0,9,0,0
+eecf38f4-239ed685,test,night,clear,city street,36fe0e604d52c6b7c2318bff8c3afec1,0,6,0,9
+f44d7f63-524ae4b2,test,night,clear,highway,7935da5258d49b8ed70b4b9ec24a2f7a,0,5,0,0
+cce8ee4f-ed9bff06,test,night,clear,highway,7ce8cefa881f359c8b09a9ebddcc825d,0,3,0,0
+ea49a2fa-eb2781d7,test,night,clear,highway,382af4ea51800e873c73f891e22bf80e,0,5,1,0
+ea37645b-e913f149,test,night,clear,city street,16bc6196dee085561399328b4cc4baa9,0,29,0,3
+ceb40a99-9e70ba57,test,night,clear,city street,11f66cf67561fd9394883c7952c2e94b,0,13,0,1
+d13ab800-c57b2e14,test,night,clear,highway,87176e4848928ae45f5a1562dc71d4ba,0,16,0,2
+dd2518f0-808988a5,test,night,clear,highway,c21ea75d02daa62a851689efd9fc3590,0,14,0,1
+ed3c1812-962419ef,test,night,clear,city street,4a6bffb14623d8b84a4130c7556408ab,0,3,3,0
+e57a9656-c637a964,test,night,clear,highway,a19ab3be6f313e0f69e8ad721cc32399,0,8,0,1
+cf3b0008-28d17e28,test,night,clear,highway,086fe95676d7f9e7264be1346fdbc386,0,5,0,0
+e80c5120-b47336fa,test,night,clear,city street,847e82e73f841b2087c58705e13018d7,0,16,0,2
+ceb40a99-042411c7,test,night,clear,highway,7e80c976ed02997e6423df8f18d953f3,0,3,0,0
+f64d25b7-597a624e,test,night,clear,city street,150129b466fb972ed09d96b1f97cb83e,4,3,1,6
