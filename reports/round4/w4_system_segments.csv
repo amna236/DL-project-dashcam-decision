@@ -1,0 +1,101 @@
+segment,member,light,system,share,frames,reason
+seg_301,Zoya,day,MAINTAIN,1.0,120,traffic far ahead in our path
+seg_302,Zoya,day,MAINTAIN,1.0,121,traffic far ahead in our path
+seg_303,Zoya,day,SPEED UP,1.0,120,our path is clear
+seg_304,Ahlam,day,STOP,0.669,121,standing behind a vehicle
+seg_305,Ahlam,day,MAINTAIN,0.942,120,traffic far ahead in our path
+seg_306,Amna,night,MAINTAIN,1.0,120,traffic far ahead in our path
+seg_307,Zoya,day,STOP,0.686,121,red light ahead
+seg_308,Zoya,night,STOP,1.0,121,vehicle right in front of us
+seg_309,Zoya,day,SPEED UP,0.537,121,our path is clear
+seg_310,Ahlam,day,SPEED UP,1.0,120,our path is clear
+seg_311,Ahlam,night,STOP,0.471,121,red light ahead
+seg_312,Amna,day,MAINTAIN,0.595,121,traffic far ahead in our path
+seg_313,Zoya,day,SPEED UP,1.0,120,our path is clear
+seg_314,Zoya,night,SPEED UP,1.0,121,our path is clear
+seg_315,Zoya,night,SPEED UP,1.0,120,our path is clear
+seg_316,Ahlam,day,SLOW DOWN,0.587,121,pedestrian near our path
+seg_317,Ahlam,day,STOP,1.0,120,red light ahead
+seg_318,Amna,day,STOP,1.0,120,red light ahead
+seg_319,Zoya,day,STOP,0.7,120,vehicle right in front of us
+seg_320,Zoya,night,STOP,1.0,121,red light ahead
+seg_321,Zoya,day,SLOW DOWN,0.851,121,yellow light ahead
+seg_322,Ahlam,day,STOP,1.0,120,vehicle right in front of us
+seg_323,Ahlam,day,STOP,1.0,121,vehicle right in front of us
+seg_324,Amna,night,SLOW DOWN,1.0,121,vehicle ahead at medium distance
+seg_325,Zoya,day,STOP,1.0,121,red light ahead
+seg_326,Zoya,night,STOP,0.858,120,red light ahead
+seg_327,Zoya,day,STOP,1.0,120,red light ahead
+seg_328,Ahlam,night,STOP,1.0,119,vehicle right in front of us
+seg_329,Ahlam,day,SPEED UP,1.0,120,our path is clear
+seg_330,Amna,day,SPEED UP,1.0,119,our path is clear
+seg_331,Zoya,night,SPEED UP,1.0,120,our path is clear
+seg_332,Zoya,night,MAINTAIN,0.892,120,traffic far ahead in our path
+seg_333,Zoya,day,SPEED UP,1.0,120,our path is clear
+seg_334,Ahlam,day,STOP,0.683,120,vehicle right in front of us
+seg_335,Ahlam,night,SLOW DOWN,0.442,120,yellow light ahead
+seg_336,Amna,night,SPEED UP,0.583,120,our path is clear
+seg_337,Zoya,night,SPEED UP,1.0,121,our path is clear
+seg_338,Zoya,night,STOP,0.567,120,standing behind a vehicle
+seg_339,Zoya,night,SPEED UP,1.0,121,our path is clear
+seg_340,Ahlam,night,MAINTAIN,0.628,121,traffic far ahead in our path
+seg_341,Ahlam,day,SLOW DOWN,0.558,120,vehicle ahead at medium distance
+seg_342,Amna,day,SLOW DOWN,1.0,120,vehicle ahead at medium distance
+seg_343,Zoya,day,MAINTAIN,0.75,120,traffic far ahead in our path
+seg_344,Zoya,day,STOP,0.479,119,pedestrian in our path
+seg_345,Zoya,night,SPEED UP,1.0,120,our path is clear
+seg_346,Ahlam,day,STOP,1.0,120,vehicle right in front of us
+seg_347,Ahlam,day,STOP,0.642,120,red light ahead
+seg_348,Amna,day,MAINTAIN,0.525,120,traffic far ahead in our path
+seg_349,Zoya,day,SLOW DOWN,1.0,121,vehicle ahead at medium distance
+seg_350,Zoya,day,MAINTAIN,0.442,120,traffic far ahead in our path
+seg_351,Zoya,day,MAINTAIN,0.608,120,traffic far ahead in our path
+seg_352,Ahlam,day,STOP,1.0,120,vehicle right in front of us
+seg_353,Ahlam,day,MAINTAIN,0.808,120,traffic far ahead in our path
+seg_354,Amna,day,MAINTAIN,1.0,121,traffic far ahead in our path
+seg_355,Zoya,day,SLOW DOWN,1.0,120,vehicle ahead at medium distance
+seg_356,Zoya,day,SPEED UP,1.0,121,our path is clear
+seg_357,Zoya,night,MAINTAIN,0.708,120,traffic far ahead in our path
+seg_358,Ahlam,day,SLOW DOWN,0.901,121,vehicle ahead at medium distance
+seg_359,Ahlam,day,SPEED UP,1.0,121,our path is clear
+seg_360,Amna,day,SLOW DOWN,0.777,121,yellow light ahead
+seg_361,Zoya,day,MAINTAIN,1.0,120,traffic far ahead in our path
+seg_362,Zoya,day,SPEED UP,0.579,121,our path is clear
+seg_363,Zoya,night,STOP,0.758,120,standing behind a vehicle
+seg_364,Ahlam,day,STOP,0.592,120,vehicle right in front of us
+seg_365,Ahlam,night,STOP,1.0,121,standing behind a vehicle
+seg_366,Amna,night,STOP,0.403,119,red light ahead
+seg_367,Zoya,day,SPEED UP,1.0,121,our path is clear
+seg_368,Zoya,day,SLOW DOWN,0.85,120,vehicle ahead at medium distance
+seg_369,Zoya,day,SPEED UP,0.767,120,our path is clear
+seg_370,Ahlam,day,STOP,1.0,121,red light ahead
+seg_371,Ahlam,night,SPEED UP,1.0,120,our path is clear
+seg_372,Amna,day,MAINTAIN,1.0,120,traffic far ahead in our path
+seg_373,Zoya,day,SPEED UP,1.0,120,our path is clear
+seg_374,Zoya,night,STOP,1.0,120,vehicle right in front of us
+seg_375,Zoya,day,SPEED UP,1.0,118,our path is clear
+seg_376,Ahlam,day,MAINTAIN,0.6,120,traffic far ahead in our path
+seg_377,Ahlam,night,STOP,1.0,120,red light ahead
+seg_378,Amna,day,SPEED UP,1.0,120,our path is clear
+seg_379,Zoya,night,STOP,1.0,120,red light ahead
+seg_380,Zoya,day,MAINTAIN,0.85,120,traffic far ahead in our path
+seg_381,Zoya,night,STOP,0.579,121,red light ahead
+seg_382,Ahlam,day,MAINTAIN,0.818,121,traffic far ahead in our path
+seg_383,Ahlam,day,STOP,1.0,120,vehicle right in front of us
+seg_384,Amna,day,STOP,1.0,121,red light ahead
+seg_385,Zoya,day,STOP,0.825,120,vehicle right in front of us
+seg_386,Zoya,night,STOP,1.0,121,red light ahead
+seg_387,Zoya,night,STOP,1.0,121,standing behind a vehicle
+seg_388,Ahlam,day,SPEED UP,1.0,121,our path is clear
+seg_389,Ahlam,day,SPEED UP,1.0,119,our path is clear
+seg_390,Amna,night,SLOW DOWN,0.4,120,vehicle ahead at medium distance
+seg_391,Zoya,day,STOP,0.5,120,standing behind a vehicle
+seg_392,Zoya,day,STOP,0.633,120,vehicle right in front of us
+seg_393,Zoya,night,MAINTAIN,0.851,121,traffic far ahead in our path
+seg_394,Ahlam,day,MAINTAIN,0.642,120,traffic far ahead in our path
+seg_395,Ahlam,night,SPEED UP,0.851,121,our path is clear
+seg_396,Amna,day,STOP,1.0,121,vehicle right in front of us
+seg_397,Zoya,day,SPEED UP,1.0,121,our path is clear
+seg_398,Amna,day,SLOW DOWN,1.0,120,vehicle ahead at medium distance
+seg_399,Zoya,day,SPEED UP,0.508,120,our path is clear
+seg_400,Ahlam,day,SLOW DOWN,0.858,120,vehicle ahead at medium distance
