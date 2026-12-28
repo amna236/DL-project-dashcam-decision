@@ -1,0 +1,5 @@
+split,method,accuracy_all,accuracy_lit_14px,accuracy_lit_14px_day,accuracy_lit_14px_night,macro_f1,n_lit_14px
+val,CNN,0.8701,0.8637,0.7952,0.9087,0.7532,2406
+val,HSV rule,0.629,0.7473,0.5816,0.8578,,2406
+test,CNN,0.8752,0.8686,0.7944,0.9188,0.75,2321
+test,HSV rule,0.6443,0.76,0.6071,0.8581,,2321
