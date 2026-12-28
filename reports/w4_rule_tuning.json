@@ -1,0 +1,18 @@
+{
+ "settings": {
+  "STOPPED": 0.07,
+  "NEAR_SLOWS": true,
+  "MID_SLOWS": true,
+  "BUSY": 3,
+  "SPEED_MAX": 99,
+  "CROWD": 5,
+  "GROWTH": 0.1,
+  "NEAR_HEIGHT": 0.08,
+  "MID_HEIGHT": 0.05,
+  "MIN_CONFIDENCE": 0.4,
+  "release_after": 12,
+  "speed_after": 30
+ },
+ "cross_validated_accuracy": 0.72,
+ "fitted_accuracy": 0.73
+}

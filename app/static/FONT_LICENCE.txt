@@ -1,0 +1,1 @@
+overpass.woff2: Overpass typeface, SIL Open Font License 1.1, https://github.com/RedHatOfficial/Overpass (stored here so the app looks the same offline).

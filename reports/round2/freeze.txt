@@ -1,0 +1,5 @@
+Rules frozen 2026-12-21 17:32, before any round 2 label existed.
+77e21f5d2808b117a6e484c57b23b8e4c43e43055c0b2575361a39c960f06a4b *src/rules.py
+71034b4f634f6a08dc004c85b755e2fedad839fa8917f5ebdedba2fb7b0cc6cd *src/smoothing.py
+0952d55625c3db64c3698ba62f42baec7456392b41cef4630073751b34e3591d *src/ego_motion.py
+f0250741a768013268085a31d367c7dba956693543e1da9c1ca71f6b99de3fba *src/advisor.py

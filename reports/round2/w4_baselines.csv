@@ -1,0 +1,4 @@
+method,accuracy
+full system,0.58
+"car stopped: STOP, otherwise SLOW DOWN",0.54
+always SLOW DOWN,0.44

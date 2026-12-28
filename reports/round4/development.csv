@@ -1,0 +1,3 @@
+measure,accuracy
+"live replay, round 3 segments (used to choose the limits)",0.62
+"live replay, held-out videos, vote of best settings",0.542

@@ -45,6 +45,9 @@ def action(*objects, **kw):
     (MAINTAIN, [obj("car", 0.58)]),                             # far and not approaching
     (SPEED, []),                                                # road clear
     (SPEED, [obj("car", 0.80, x=0.22)]),                        # car in the next lane
+    (MAINTAIN, [obj("car", 0.85, height=0.04)]),                # low in the frame but small: far, not near
+    (MAINTAIN, [obj("car", 0.70, height=0.04)]),                # small box is not mid either
+    (SLOW, [obj("car", 0.60, x=0.22, height=0.03) for _ in range(6)]),    # many road users in view: busy road
 ])
 def test_rules(expected, objects):
     assert action(*objects) == expected
@@ -102,3 +105,61 @@ def test_light_color(bgr, expected):
     crop = np.full((30, 12, 3), 30, np.uint8)
     crop[3:10, 2:10] = bgr
     assert light_color(crop) == expected
+
+
+def test_our_own_movement():
+    near = obj("car", 0.85)
+    assert decide([near], ZONES, motion=0.5).action == SLOW              # following a near car while moving
+    assert decide([near], ZONES, motion=0.0).action == STOP              # standing behind it
+    assert decide([obj("person", 0.90)], ZONES, motion=0.5).action == STOP
+    assert decide([], ZONES, motion=0.0).reason == "our car is standing still"
+    green = obj("traffic light", 0.30, 0.04, color="green")
+    assert decide([green], ZONES, motion=0.0).action == SPEED            # green ahead: free to go
+
+
+def test_busy_road():
+    cars = [obj("car", 0.80, x=x) for x in (0.02, 0.22, 0.98)]
+    assert decide(cars, ZONES, motion=0.5).action == SLOW
+
+
+def test_learned_decision():
+    """The learned step stops behind a close car when we stand still, and does not flicker."""
+    from decision_model import DecisionModel
+    model = DecisionModel(ZONES)
+    shown = [model.update([obj("car", 0.85, height=0.35)], 100, 0.01)[1] for _ in range(120)]
+    assert shown[-1].action == STOP and shown[-1].reason
+    model.reset()
+    shown = [model.update([obj("car", 0.55, height=0.03)], 100, 1.5)[1].action for _ in range(120)]
+    assert shown[-1] != STOP and sum(a != b for a, b in zip(shown, shown[1:])) <= 2
+
+
+def test_guide_rules():
+    """The four lines of the labelling guide, fed frame by frame."""
+    from guide_rules import GuideRules
+    model = GuideRules(ZONES)
+    red = obj("traffic light", 0.30, 0.04, color="red")
+    cases = [([red], 0.5, STOP), ([obj("car", 0.85, height=0.40)], 0.5, STOP), ([obj("car", 0.75, height=0.10)], 0.0, STOP),
+             ([obj("car", 0.75, height=0.20)], 0.5, SLOW), ([obj("car", 0.65, height=0.10)], 0.5, MAINTAIN), ([], 0.5, SPEED)]
+    for objects, motion, expected in cases:
+        model.reset()
+        shown = [model.update(objects, 100, motion)[1] for _ in range(120)]
+        assert shown[-1].action == expected and shown[-1].reason
+    model.reset()
+    assert [model.update([], 5, 0.5)[1].action for _ in range(120)][-1] == MAINTAIN      # too dark to speed up
+
+
+def test_scene_decision():
+    """Vehicles ahead are found in metres, the advice holds steady, and every advisory has a reason."""
+    import numpy as np
+    from scene_decision import NAMES, ORDER, RoadSignals, SceneDecision
+    signals = RoadSignals()
+    signals.update([obj("car", 0.80, height=0.20)], 100, 0.5)
+    now = dict(zip(NAMES, signals.averages()))
+    assert abs(1 / now["near"] - 9) < 0.1 and now["cars_path"] == 1             # 1.5 m tall, 0.20 of the frame: 9 m away
+    signals = RoadSignals()
+    signals.update([obj("car", 0.80, x=0.9, height=0.20)], 100, 0.5)
+    assert dict(zip(NAMES, signals.averages()))["cars_path"] == 0
+    model = SceneDecision(picture=lambda frames: np.zeros((len(frames), 768), np.float32))
+    shown = [model.update([obj("car", 0.85, height=0.35)], 100, 0.01, None)[1] for _ in range(150)]
+    assert shown[-1].action in ORDER and shown[-1].reason
+    assert sum(a.action != b.action for a, b in zip(shown, shown[1:])) <= 2

@@ -1,0 +1,19 @@
+Frozen before any round 4 label was seen. Decision step: src/guide_rules.py, limits chosen on the 100 segments of round 3 (live replay).
+Development figures: 0.62 on the segments used for choosing, 0.50 to 0.56 on held-out videos.
+Decided beforehand: each segment gets two separate labels; equal labels stand, the pair settles the others without seeing the system's output; scored once on all 100.
+Compared on the same segments with the first rules (round 2 system). Reported whatever the result.
+Sun Dec 27 04:17:24 PST 2026
+a9687a38efae56072de3af0692d7e92ca417179b0a03daa905b49c4f4ad572f2 *models/yolov8s_bdd.pt
+cd0b9298dbc2cc1f3ab92fd615e1577418772acd569c24b0840426885e5fd8ac *models/light_color.pt
+4c80177b38e04e0df2c54a46a2f77d83ae12c002ce79937915deb68bb3251be7 *src/advisor.py
+f7174935e7b40e4213dab01326e011f3882a7cbacf8ffbcfd7208c7fd2ccd307 *src/guide_rules.py
+2f6eb6c21c98a775dd6722da4f6fdaef410220299678c04bdc1127556a7ac394 *src/features.py
+0952d55625c3db64c3698ba62f42baec7456392b41cef4630073751b34e3591d *src/ego_motion.py
+77e21f5d2808b117a6e484c57b23b8e4c43e43055c0b2575361a39c960f06a4b *src/rules.py
+71034b4f634f6a08dc004c85b755e2fedad839fa8917f5ebdedba2fb7b0cc6cd *src/smoothing.py
+e2c4a8cf1b09739f9f566d85b91060b544c193353c8eca7c10fc92f901496cf5 *src/zones.py
+f2f6163d48afe6bbdac0f2102a60a506d3d28083dc4d202cf0f249b1b42973e7 *src/light_classifier.py
+cbe6d3049cb0a279d072c23f53d7f4ff619053b7ea08e24d0bfa4d5e332d4950 *src/eval_advisory.py
+4800ce64d01eb2447f91b6e056e866ee0387d59d8b3e89050f6b0db9a6830981 *src/labels_round4.py
+bdefbcfa4fb6cde543268c009861a4b7e9c466ef03392ff128f7404370631cb1 *src/run_videos.py
+1630c4d3621c65956b2b823a3e2875f6b40cb260e0ddca212f1c07170c0feeb5 *data/videos/segments_round4.csv
