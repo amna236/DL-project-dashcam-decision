@@ -17,3 +17,6 @@ optuna==5.1.0
 onnx==1.22.0
 onnxruntime==1.29.0
 pytest==8.3.4
+streamlit==1.62.0
+imageio-ffmpeg==0.8.2
+lap==0.5.14

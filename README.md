@@ -20,7 +20,7 @@ Recent driving-perception papers either detect objects without tracking them or 
 3. Add ByteTrack and the rule-based decision layer, and reach at least 80% advisory accuracy on 100 manually labelled video segments at 15 FPS or more on our laptop GPU.
 
 ## Dataset
-[BDD100K](https://bdd-data.berkeley.edu): 1280x720 dashcam images with labelled boxes. See the dataset's own licence for terms of use. The images are not stored in this repository.
+[BDD100K](https://bdd-data.berkeley.edu): 1280x720 dashcam images with labelled boxes. See the dataset's own licence for terms of use. The full image set is not stored in this repository. `data/sample/` has 30 test images with their labels.
 
 We use a 12,000-image subset and 4 classes. Test images come from the official test folder, and validation is created from official train.
 
@@ -102,12 +102,82 @@ All training runs on our laptop (NVIDIA RTX A1000, 4 GB).
 
 Transfer learning gives the largest gain (10.4 points). Dropout did not help.
 
+## Week 4 results (tracking, advisory and app)
+**Detector, test split.** Fine-tuning YOLOv8s on our training set.
+
+| Condition | mAP50 COCO | mAP50 fine-tuned | Gain (points) |
+|---|---|---|---|
+| All | 0.401 | 0.588 | +18.7 |
+| Daytime | 0.442 | 0.603 | +16.2 |
+| Night | 0.318 | 0.559 | +24.1 |
+
+**Traffic light colour.** A small CNN reads lit lights with 86.9% accuracy on test crops, against 76.0% for the earlier HSV rule.
+
+**Full system.** YOLOv8s, ByteTrack, the light-colour CNN, an optical-flow check of whether our own car is moving, the rules in `src/rules.py`, and smoothing over time (`src/smoothing.py`). Every advisory shows the rule that caused it.
+
+**Advisory accuracy.** Each test uses 4-second segments with one of the four advisories as label. A segment counts as correct when the advisory shown for most of its frames matches the label. The rules were tuned on the 100 segments of round 1 (49% before tuning, 72% in cross-validation), frozen, and then tested four times on new videos.
+
+| Test of the frozen rules | Segments | Correct | Car stopped: STOP, otherwise SLOW DOWN |
+|---|---|---|---|
+| Round 2 | 100 | 58% | 54% |
+| Round 3 | 100 | 39% | 35% |
+| Round 4 | 100 | 42% | 42% |
+| Round 5 | 100 | 55% | 50% |
+| **All four (final result)** | **400** | **48.5%** | **45%** |
+
+The 95% interval for the final result is about 44% to 53%. Day segments scored 52.5% and night segments 42.6%.
+
+| Label, all four tests | Correct |
+|---|---|
+| STOP | 93 of 118 |
+| SLOW DOWN | 91 of 122 |
+| MAINTAIN | 9 of 116 |
+| SPEED UP | 1 of 44 |
+
+**How the labels were made.** In rounds 2 and 3 one member labelled each segment. After round 3 we saw that open roads were labelled differently from round to round, so we wrote a guide for unclear cases (`src/segments_round4.py`). In rounds 4 and 5 every segment got two labels, and the pair settled the differences before seeing the system's output. Two members agreed on 68 of 100 segments in round 4 (Scott's pi 0.57). A first set of label files for round 4 was not used, because the four files had identical labels and notes and so were not independent; the members then labelled again. In round 5 they agreed on 75 of 100 (0.64). The members labelled round 5 by hand too; their files were not direct downloads from the labelling page (`reports/round5/label_files.txt`). Without round 5 the rules score 46.3% on 300 segments.
+
+**Other versions we tried.** Each was frozen before its test and compared with the rules on the same segments.
+
+| Version | Round 3 | Round 4 | Round 5 |
+|---|---|---|---|
+| **Rules (in the app)** | **39%** | **42%** | **55%** |
+| Learned model on road signals (`src/decision_model.py`) | 37% | | |
+| Rules from the labelling guide (`src/guide_rules.py`) | | 49% | 44% |
+| Road signals and whole-scene network (`src/scene_decision.py`) | | | 39% |
+
+None was clearly better. Over rounds 4 and 5 the guide rules were right on 93 of 200 segments and the first rules on 97. We kept the first rules because they are the simplest and the most tested. This choice was made after seeing all results.
+
+**Speed** on the 50 round 2 videos: 26.9 FPS on average, and 11.9 FPS for the slowest 5% of frames.
+
+**Against the objectives:** the detector target (at least +10 points of mAP50) was met. The average speed is above 15 FPS, although the slowest frames are below it. The 80% advisory accuracy target was **not met**.
+
+**Limitations**
+- The system is too cautious. It said SLOW DOWN on 84 of the 116 segments labelled MAINTAIN and on 34 of the 44 labelled SPEED UP.
+- The lead over the simple stopped-or-moving check is small, about 3 points.
+- Two people following the same guide agreed on 68% of segments, so 80% was a demanding target for these labels.
+- Labelling changed between rounds, so scores of different rounds are not directly comparable.
+
+**Run the app and the evaluation**
+```
+python src/light_classifier.py prepare               # then: train, test
+streamlit run app/app.py                             # uses the trained models in models/
+python scripts/download_bdd_videos.py 50 43 bdd_test2 bdd_test
+python src/segments_round2.py                        # cuts the segments to label
+python src/run_videos.py round2
+python src/eval_advisory.py system round2
+python src/eval_advisory.py score round2             # after the labels are in data/labelling_round2/labels/
+python src/rules_summary.py                          # all four tests of the rules
+```
+Videos and label files are not stored in this repository. The frozen rules are recorded in `reports/round2/`. The frozen code and results of the other versions are in `reports/round3/`, `reports/round4/` and `reports/round5/`.
+
 ## Folders
 | Folder | Purpose |
 |---|---|
 | `data/` | Split files. The dataset itself is ignored by git |
 | `notebooks/` | `01_eda_baseline.ipynb`, `02_proposed_model.ipynb` |
 | `src/` | Data preparation, models, training, evaluation |
-| `models/` | Saved models (ignored by git) |
+| `models/` | Trained models (the COCO YOLOv8s weights download themselves) |
 | `reports/` | Results and figures |
-| `app/` | Web app (Week 4) |
+| `app/` | Web app |
+| `scripts/` | Downloading the dataset and videos |
+| `tests/` | Tests of the decision rules |
