@@ -1,0 +1,101 @@
+segment,member,light,system,share,frames,reason
+seg_101,Zoya,day,SLOW DOWN,0.633,120,"busy road, 3 road users in view"
+seg_102,Zoya,day,SLOW DOWN,1.0,121,"car far ahead, approaching fast"
+seg_103,Zoya,day,STOP,1.0,120,"car in path, near"
+seg_104,Zoya,night,STOP,1.0,120,red light ahead
+seg_105,Zoya,night,STOP,1.0,121,red light ahead
+seg_106,Zoya,day,STOP,1.0,120,"car in path, near"
+seg_107,Zoya,night,STOP,1.0,119,"pedestrian in path, mid"
+seg_108,Zoya,day,STOP,1.0,120,"pedestrian in path, near"
+seg_109,Zoya,day,STOP,1.0,119,"car in path, near"
+seg_110,Zoya,day,SLOW DOWN,0.883,120,"busy road, 11 road users in view"
+seg_111,Zoya,night,SLOW DOWN,0.706,119,"truck in path, near"
+seg_112,Zoya,day,STOP,1.0,121,our car is standing still
+seg_113,Zoya,day,STOP,0.588,119,our car is standing still
+seg_114,Zoya,night,SLOW DOWN,0.558,120,"busy road, 9 road users in view"
+seg_115,Zoya,night,MAINTAIN,1.0,120,"path clear, but low visibility"
+seg_116,Zoya,night,SLOW DOWN,0.917,120,"car far ahead, approaching fast"
+seg_117,Zoya,day,SLOW DOWN,1.0,120,"car in path, near"
+seg_118,Zoya,night,SLOW DOWN,1.0,121,"car far ahead, approaching fast"
+seg_119,Zoya,day,SLOW DOWN,1.0,120,"car in path, medium distance"
+seg_120,Zoya,day,STOP,1.0,120,"pedestrian in path, mid"
+seg_121,Zoya,day,SLOW DOWN,1.0,120,"busy road, 3 road users in view"
+seg_122,Zoya,day,SLOW DOWN,1.0,121,"busy road, 8 road users in view"
+seg_123,Zoya,day,SLOW DOWN,1.0,121,"busy road, 10 road users in view"
+seg_124,Zoya,day,SLOW DOWN,0.758,120,"busy road, 11 road users in view"
+seg_125,Zoya,night,STOP,1.0,120,red light ahead
+seg_126,Ahlam,night,STOP,0.742,120,our car is standing still
+seg_127,Ahlam,day,SLOW DOWN,1.0,120,"busy road, 14 road users in view"
+seg_128,Ahlam,day,STOP,1.0,121,red light ahead
+seg_129,Ahlam,day,SPEED UP,0.545,121,road clear
+seg_130,Ahlam,day,SLOW DOWN,0.926,121,"busy road, 10 road users in view"
+seg_131,Ahlam,day,STOP,1.0,120,"car in path, near"
+seg_132,Ahlam,day,STOP,1.0,121,red light ahead
+seg_133,Ahlam,day,SLOW DOWN,1.0,120,"truck in path, near"
+seg_134,Ahlam,day,SLOW DOWN,1.0,120,"busy road, 11 road users in view"
+seg_135,Ahlam,night,SLOW DOWN,1.0,120,"busy road, 9 road users in view"
+seg_136,Ahlam,night,STOP,0.925,120,red light ahead
+seg_137,Ahlam,night,STOP,1.0,120,red light ahead
+seg_138,Ahlam,day,SLOW DOWN,1.0,120,"busy road, 13 road users in view"
+seg_139,Ahlam,night,SLOW DOWN,1.0,120,"busy road, 5 road users in view"
+seg_140,Ahlam,day,STOP,1.0,120,red light ahead
+seg_141,Ahlam,day,SLOW DOWN,1.0,120,"truck in path, near"
+seg_142,Ahlam,day,STOP,0.875,120,our car is standing still
+seg_143,Ahlam,night,STOP,1.0,120,our car is standing still
+seg_144,Ahlam,night,SLOW DOWN,0.942,120,"busy road, 6 road users in view"
+seg_145,Ahlam,night,SLOW DOWN,0.692,120,"busy road, 5 road users in view"
+seg_146,Ahlam,day,SLOW DOWN,1.0,121,"busy road, 3 road users in view"
+seg_147,Ahlam,day,STOP,0.667,120,red light ahead
+seg_148,Ahlam,night,SLOW DOWN,0.55,120,"car in path, medium distance"
+seg_149,Ahlam,day,STOP,1.0,120,red light ahead
+seg_150,Ahlam,day,STOP,0.717,120,our car is standing still
+seg_151,Amna,day,MAINTAIN,0.6,120,car far ahead
+seg_152,Amna,day,SLOW DOWN,1.0,121,"busy road, 3 road users in view"
+seg_153,Amna,day,SLOW DOWN,0.826,121,"busy road, 8 road users in view"
+seg_154,Amna,day,SLOW DOWN,1.0,120,"busy road, 13 road users in view"
+seg_155,Amna,day,STOP,0.542,120,red light ahead
+seg_156,Amna,night,STOP,0.86,121,red light ahead
+seg_157,Amna,day,STOP,0.563,119,red light ahead
+seg_158,Amna,day,STOP,0.45,120,red light ahead
+seg_159,Amna,day,STOP,1.0,120,red light ahead
+seg_160,Amna,day,SLOW DOWN,1.0,120,"busy road, 4 road users in view"
+seg_161,Amna,night,STOP,1.0,121,our car is standing still
+seg_162,Amna,night,SLOW DOWN,0.843,121,"busy road, 11 road users in view"
+seg_163,Amna,day,SLOW DOWN,0.617,120,"busy road, 3 road users in view"
+seg_164,Amna,night,SLOW DOWN,0.75,120,"car in path, medium distance"
+seg_165,Amna,day,SLOW DOWN,1.0,120,"busy road, 3 road users in view"
+seg_166,Amna,night,SLOW DOWN,0.926,121,"busy road, 3 road users in view"
+seg_167,Amna,day,STOP,1.0,121,"car in path, near"
+seg_168,Amna,day,SLOW DOWN,1.0,120,"busy road, 4 road users in view"
+seg_169,Amna,day,SLOW DOWN,1.0,121,"busy road, 13 road users in view"
+seg_170,Amna,night,STOP,1.0,120,red light ahead
+seg_171,Amna,day,STOP,0.683,120,red light ahead
+seg_172,Amna,day,SLOW DOWN,1.0,120,"busy road, 10 road users in view"
+seg_173,Amna,day,STOP,1.0,121,"car in path, near"
+seg_174,Amna,day,SLOW DOWN,1.0,120,"busy road, 11 road users in view"
+seg_175,Amna,night,MAINTAIN,1.0,120,"path clear, but low visibility"
+seg_176,Fatir,night,SLOW DOWN,0.85,120,"busy road, 7 road users in view"
+seg_177,Fatir,day,STOP,1.0,120,"car in path, near"
+seg_178,Fatir,night,STOP,1.0,120,our car is standing still
+seg_179,Fatir,night,SLOW DOWN,1.0,120,"busy road, 6 road users in view"
+seg_180,Fatir,day,STOP,1.0,120,our car is standing still
+seg_181,Fatir,day,STOP,1.0,121,"car in path, near"
+seg_182,Fatir,day,STOP,0.692,120,red light ahead
+seg_183,Fatir,day,SLOW DOWN,1.0,121,"car in path, near"
+seg_184,Fatir,day,SLOW DOWN,1.0,120,"busy road, 10 road users in view"
+seg_185,Fatir,day,STOP,0.9,120,red light ahead
+seg_186,Fatir,day,SLOW DOWN,1.0,120,"busy road, 13 road users in view"
+seg_187,Fatir,day,SLOW DOWN,1.0,121,"busy road, 7 road users in view"
+seg_188,Fatir,night,MAINTAIN,0.603,121,car far ahead
+seg_189,Fatir,night,SLOW DOWN,0.513,119,"car in path, near"
+seg_190,Fatir,day,SLOW DOWN,1.0,121,"car in path, near"
+seg_191,Fatir,day,SLOW DOWN,1.0,120,"busy road, 4 road users in view"
+seg_192,Fatir,day,SLOW DOWN,0.883,120,"busy road, 12 road users in view"
+seg_193,Fatir,day,SLOW DOWN,1.0,120,"busy road, 11 road users in view"
+seg_194,Fatir,day,STOP,1.0,120,our car is standing still
+seg_195,Fatir,night,STOP,1.0,120,our car is standing still
+seg_196,Fatir,night,STOP,1.0,120,our car is standing still
+seg_197,Fatir,night,STOP,0.842,120,our car is standing still
+seg_198,Fatir,night,SLOW DOWN,0.65,120,"busy road, 5 road users in view"
+seg_199,Fatir,night,SLOW DOWN,1.0,121,"car far ahead, approaching fast"
+seg_200,Fatir,night,SLOW DOWN,0.817,120,"car in path, near"

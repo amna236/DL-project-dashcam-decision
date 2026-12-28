@@ -1,0 +1,101 @@
+segment,member,light,system,share,frames,reason,advisory,note,correct
+seg_101,Zoya,day,SLOW DOWN,0.633,120,"busy road, 3 road users in view",STOP,"Taxi crosses close in front in first half, then clears",False
+seg_102,Zoya,day,SLOW DOWN,1.0,121,"car far ahead, approaching fast",MAINTAIN,"Parked cars along right side, lane ahead open",False
+seg_103,Zoya,day,STOP,1.0,120,"car in path, near",STOP,Stopped car very close ahead,True
+seg_104,Zoya,night,STOP,1.0,120,red light ahead,STOP,Red light; person at crosswalk near end,True
+seg_105,Zoya,night,STOP,1.0,121,red light ahead,STOP,Red light,True
+seg_106,Zoya,day,STOP,1.0,120,"car in path, near",STOP,"Car very close ahead, may be parked",True
+seg_107,Zoya,night,STOP,1.0,119,"pedestrian in path, mid",SLOW DOWN,Light turns from green to yellow,False
+seg_108,Zoya,day,STOP,1.0,120,"pedestrian in path, near",STOP,Person crossing in front,True
+seg_109,Zoya,day,STOP,1.0,119,"car in path, near",STOP,Vehicle close ahead with brake lights,True
+seg_110,Zoya,day,SLOW DOWN,0.883,120,"busy road, 11 road users in view",SLOW DOWN,"Vehicles ahead, going through intersection",True
+seg_111,Zoya,night,SLOW DOWN,0.706,119,"truck in path, near",SLOW DOWN,"Truck ahead, another alongside",True
+seg_112,Zoya,day,STOP,1.0,121,our car is standing still,STOP,View barely moves; car with brake lights at right. Unclear,True
+seg_113,Zoya,day,STOP,0.588,119,our car is standing still,MAINTAIN,Curved ramp; car passes on left near end,False
+seg_114,Zoya,night,SLOW DOWN,0.558,120,"busy road, 9 road users in view",MAINTAIN,Dim narrow street with parked cars,False
+seg_115,Zoya,night,MAINTAIN,1.0,120,"path clear, but low visibility",MAINTAIN,"Dark curved road, clear",True
+seg_116,Zoya,night,SLOW DOWN,0.917,120,"car far ahead, approaching fast",MAINTAIN,Green lights; dark with windshield reflections,False
+seg_117,Zoya,day,SLOW DOWN,1.0,120,"car in path, near",SLOW DOWN,Following taxi on busy street,True
+seg_118,Zoya,night,SLOW DOWN,1.0,121,"car far ahead, approaching fast",MAINTAIN,Dark; traffic ahead is far,False
+seg_119,Zoya,day,SLOW DOWN,1.0,120,"car in path, medium distance",SLOW DOWN,Queued traffic ahead,True
+seg_120,Zoya,day,STOP,1.0,120,"pedestrian in path, mid",SLOW DOWN,"Person walking away ahead, reaching the parked cars; STOP also arguable",False
+seg_121,Zoya,day,SLOW DOWN,1.0,120,"busy road, 3 road users in view",SPEED UP,"Distant car crosses early, then road is clear",False
+seg_122,Zoya,day,SLOW DOWN,1.0,121,"busy road, 8 road users in view",SLOW DOWN,Busy intersection with officers and truck,True
+seg_123,Zoya,day,SLOW DOWN,1.0,121,"busy road, 10 road users in view",MAINTAIN,Rain and wet road; own lane open for some distance,False
+seg_124,Zoya,day,SLOW DOWN,0.758,120,"busy road, 11 road users in view",SLOW DOWN,Car ahead at intersection,True
+seg_125,Zoya,night,STOP,1.0,120,red light ahead,STOP,Red light,True
+seg_126,Ahlam,night,STOP,0.742,120,our car is standing still,MAINTAIN,Night street with parked cars; green lights far,False
+seg_127,Ahlam,day,SLOW DOWN,1.0,120,"busy road, 14 road users in view",MAINTAIN,Highway; traffic well ahead,False
+seg_128,Ahlam,day,STOP,1.0,121,red light ahead,STOP,Vehicle crossing close in front,True
+seg_129,Ahlam,day,SPEED UP,0.545,121,road clear,SLOW DOWN,Approaching stop sign; car crossing ahead. STOP arguable,False
+seg_130,Ahlam,day,SLOW DOWN,0.926,121,"busy road, 10 road users in view",SLOW DOWN,Residential intersection with crosswalk,True
+seg_131,Ahlam,day,STOP,1.0,120,"car in path, near",STOP,Taxi very close ahead with brake lights,True
+seg_132,Ahlam,day,STOP,1.0,121,red light ahead,STOP,"Car crosses, then person walks in front",True
+seg_133,Ahlam,day,SLOW DOWN,1.0,120,"truck in path, near",SLOW DOWN,Bus ahead in busy city traffic,True
+seg_134,Ahlam,day,SLOW DOWN,1.0,120,"busy road, 11 road users in view",MAINTAIN,Highway; traffic ahead not close,False
+seg_135,Ahlam,night,SLOW DOWN,1.0,120,"busy road, 9 road users in view",SLOW DOWN,School zone at night; car ahead and oncoming traffic,True
+seg_136,Ahlam,night,STOP,0.925,120,red light ahead,SPEED UP,Light turns green early; road clear. MAINTAIN arguable,False
+seg_137,Ahlam,night,STOP,1.0,120,red light ahead,STOP,Red light,True
+seg_138,Ahlam,day,SLOW DOWN,1.0,120,"busy road, 13 road users in view",SLOW DOWN,Narrow residential street; motorcycle early on,True
+seg_139,Ahlam,night,SLOW DOWN,1.0,120,"busy road, 5 road users in view",SLOW DOWN,Night traffic at medium distance,True
+seg_140,Ahlam,day,STOP,1.0,120,red light ahead,STOP,Red light; person crossing,True
+seg_141,Ahlam,day,SLOW DOWN,1.0,120,"truck in path, near",STOP,Truck across the road ahead,False
+seg_142,Ahlam,day,STOP,0.875,120,our car is standing still,SLOW DOWN,Cyclist ahead; vehicle close at right,False
+seg_143,Ahlam,night,STOP,1.0,120,our car is standing still,MAINTAIN,Very dark; hard to see,False
+seg_144,Ahlam,night,SLOW DOWN,0.942,120,"busy road, 6 road users in view",SLOW DOWN,Residential street at dusk; crosswalk and roundabout,True
+seg_145,Ahlam,night,SLOW DOWN,0.692,120,"busy road, 5 road users in view",STOP,Rain; lights turn red,False
+seg_146,Ahlam,day,SLOW DOWN,1.0,121,"busy road, 3 road users in view",SLOW DOWN,Crosswalk; van ahead and people further on,True
+seg_147,Ahlam,day,STOP,0.667,120,red light ahead,SLOW DOWN,Approaching intersection; people near road edge,False
+seg_148,Ahlam,night,SLOW DOWN,0.55,120,"car in path, medium distance",STOP,Truck very close ahead for most of clip,False
+seg_149,Ahlam,day,STOP,1.0,120,red light ahead,STOP,People crossing in front,True
+seg_150,Ahlam,day,STOP,0.717,120,our car is standing still,MAINTAIN,Parked car ahead at a distance; lane otherwise open,False
+seg_151,Amna,day,MAINTAIN,0.6,120,car far ahead,SPEED UP,"Vehicles at left early, then road is clear",False
+seg_152,Amna,day,SLOW DOWN,1.0,121,"busy road, 3 road users in view",SLOW DOWN,Following a car on a narrow street,True
+seg_153,Amna,day,SLOW DOWN,0.826,121,"busy road, 8 road users in view",MAINTAIN,Own lane clear; queue far ahead,False
+seg_154,Amna,day,SLOW DOWN,1.0,120,"busy road, 13 road users in view",SLOW DOWN,Snow and slush along a busy street,True
+seg_155,Amna,day,STOP,0.542,120,red light ahead,STOP,"Red light ahead, at some distance; SLOW DOWN arguable",True
+seg_156,Amna,night,STOP,0.86,121,red light ahead,MAINTAIN,Night road; traffic well ahead,False
+seg_157,Amna,day,STOP,0.563,119,red light ahead,STOP,Red signal at stop line; car ahead pulls away,True
+seg_158,Amna,day,STOP,0.45,120,red light ahead,SLOW DOWN,Turning at intersection,False
+seg_159,Amna,day,STOP,1.0,120,red light ahead,SLOW DOWN,"Busy city street, people on sidewalk",False
+seg_160,Amna,day,SLOW DOWN,1.0,120,"busy road, 4 road users in view",SLOW DOWN,Following a car up a ramp,True
+seg_161,Amna,night,STOP,1.0,121,our car is standing still,SLOW DOWN,Light turns yellow; taxi close at left; cyclist crosses at end,False
+seg_162,Amna,night,SLOW DOWN,0.843,121,"busy road, 11 road users in view",MAINTAIN,Dark snowy street; traffic far,False
+seg_163,Amna,day,SLOW DOWN,0.617,120,"busy road, 3 road users in view",SLOW DOWN,"Wet road, crosswalk, cross traffic",True
+seg_164,Amna,night,SLOW DOWN,0.75,120,"car in path, medium distance",SLOW DOWN,"Rain at night, taxi ahead",True
+seg_165,Amna,day,SLOW DOWN,1.0,120,"busy road, 3 road users in view",MAINTAIN,Traffic far ahead,False
+seg_166,Amna,night,SLOW DOWN,0.926,121,"busy road, 3 road users in view",SLOW DOWN,"Truck at right, taxi ahead",True
+seg_167,Amna,day,STOP,1.0,121,"car in path, near",STOP,Car very close ahead with brake lights,True
+seg_168,Amna,day,SLOW DOWN,1.0,120,"busy road, 4 road users in view",SLOW DOWN,Turning on a road edged with snow,True
+seg_169,Amna,day,SLOW DOWN,1.0,121,"busy road, 13 road users in view",SLOW DOWN,"Residential street, car ahead",True
+seg_170,Amna,night,STOP,1.0,120,red light ahead,STOP,Red light,True
+seg_171,Amna,day,STOP,0.683,120,red light ahead,SLOW DOWN,Vehicles ahead near intersection,False
+seg_172,Amna,day,SLOW DOWN,1.0,120,"busy road, 10 road users in view",SLOW DOWN,"Rain, vehicles ahead",True
+seg_173,Amna,day,STOP,1.0,121,"car in path, near",STOP,Vehicle very close ahead,True
+seg_174,Amna,day,SLOW DOWN,1.0,120,"busy road, 11 road users in view",MAINTAIN,Residential street with parked cars; lane open,False
+seg_175,Amna,night,MAINTAIN,1.0,120,"path clear, but low visibility",MAINTAIN,"Dark highway, no vehicles close; low visibility",True
+seg_176,Fatir,night,SLOW DOWN,0.85,120,"busy road, 7 road users in view",SLOW DOWN,Dusk; passing close to a parked car early on,True
+seg_177,Fatir,day,STOP,1.0,120,"car in path, near",STOP,"Car very close ahead, may be parked",True
+seg_178,Fatir,night,STOP,1.0,120,our car is standing still,MAINTAIN,Very dark; hard to see,False
+seg_179,Fatir,night,SLOW DOWN,1.0,120,"busy road, 6 road users in view",MAINTAIN,Dusk residential street; lane open,False
+seg_180,Fatir,day,STOP,1.0,120,our car is standing still,SLOW DOWN,Queued traffic; motorcycle ahead,False
+seg_181,Fatir,day,STOP,1.0,121,"car in path, near",STOP,Car very close ahead with brake lights,True
+seg_182,Fatir,day,STOP,0.692,120,red light ahead,STOP,Wet road; red light ahead. SLOW DOWN arguable,True
+seg_183,Fatir,day,SLOW DOWN,1.0,121,"car in path, near",SLOW DOWN,Vehicle ahead; people near road edge,True
+seg_184,Fatir,day,SLOW DOWN,1.0,120,"busy road, 10 road users in view",SLOW DOWN,Turning through a parking lot,True
+seg_185,Fatir,day,STOP,0.9,120,red light ahead,STOP,Red light,True
+seg_186,Fatir,day,SLOW DOWN,1.0,120,"busy road, 13 road users in view",SLOW DOWN,Residential street; car ahead at right,True
+seg_187,Fatir,day,SLOW DOWN,1.0,121,"busy road, 7 road users in view",SLOW DOWN,Car ahead; truck pulling out at right,True
+seg_188,Fatir,night,MAINTAIN,0.603,121,car far ahead,MAINTAIN,"Night; taxi well ahead, green lights",True
+seg_189,Fatir,night,SLOW DOWN,0.513,119,"car in path, near",STOP,Vehicle close ahead in congested traffic,False
+seg_190,Fatir,day,SLOW DOWN,1.0,121,"car in path, near",SLOW DOWN,Vehicle ahead in city traffic,True
+seg_191,Fatir,day,SLOW DOWN,1.0,120,"busy road, 4 road users in view",MAINTAIN,Lane open; cones and parked cars,False
+seg_192,Fatir,day,SLOW DOWN,0.883,120,"busy road, 12 road users in view",MAINTAIN,Lane open; traffic far ahead,False
+seg_193,Fatir,day,SLOW DOWN,1.0,120,"busy road, 11 road users in view",SLOW DOWN,Traffic ahead at medium distance,True
+seg_194,Fatir,day,STOP,1.0,120,our car is standing still,SLOW DOWN,Busy street with people near road edge,False
+seg_195,Fatir,night,STOP,1.0,120,our car is standing still,SLOW DOWN,Narrow street at night; oncoming car,False
+seg_196,Fatir,night,STOP,1.0,120,our car is standing still,SLOW DOWN,Narrow street at night; oncoming car,False
+seg_197,Fatir,night,STOP,0.842,120,our car is standing still,STOP,View faces across the road and does not move. Unclear,True
+seg_198,Fatir,night,SLOW DOWN,0.65,120,"busy road, 5 road users in view",MAINTAIN,"Night; green lights, lane clear",False
+seg_199,Fatir,night,SLOW DOWN,1.0,121,"car far ahead, approaching fast",SLOW DOWN,Night; slush and car ahead,True
+seg_200,Fatir,night,SLOW DOWN,0.817,120,"car in path, near",SLOW DOWN,Following a taxi at night,True

@@ -15,6 +15,15 @@ GROWTH = 0.10
 CROWD = 5                 # this many objects in the path and side zones is a crowded scene
 DARK_FRAME = 40           # mean brightness (0 to 255) under this is low visibility
 LOW_AVERAGE = 0.5         # average confidence under this is also low visibility
+NEAR_HEIGHT = 0.08        # a NEAR box is at least this tall (fraction of the frame)
+MID_HEIGHT = 0.05         # a MID box is at least this tall
+
+# Settings added after the first evaluation round (tuned on its 100 labelled segments)
+STOPPED = 0.07            # motion score under this means our own car is standing still
+NEAR_SLOWS = True         # while moving, a near vehicle means SLOW DOWN instead of STOP
+MID_SLOWS = True          # a vehicle at medium distance in the path means SLOW DOWN
+BUSY = 3                  # this many road users anywhere in view means SLOW DOWN
+SPEED_MAX = 99            # SPEED UP only with at most this many road users in view
 
 
 @dataclass
@@ -39,10 +48,13 @@ class Decision:
 def distance(obj):
     """NEAR, MID or FAR, from the bottom edge and the height of the box."""
     _, y1, _, y2 = obj.box
-    if y2 > 0.80 or y2 - y1 > (0.30 if obj.name == "person" else 0.25):
+    height = y2 - y1
+    # A low box is near only if it is also big enough: cameras point at different angles,
+    # so a small distant car can sit low in the frame (found on the development videos)
+    if height > (0.30 if obj.name == "person" else 0.25) or (y2 > 0.80 and height > NEAR_HEIGHT):
         return "NEAR"
     # Trucks need more room, so they count as MID a little earlier
-    return "MID" if y2 >= (0.60 if obj.name == "truck" else 0.65) else "FAR"
+    return "MID" if y2 >= (0.60 if obj.name == "truck" else 0.65) and height > MID_HEIGHT else "FAR"
 
 
 def approaching_fast(obj):
@@ -66,7 +78,7 @@ def relevant_light(obj):
     return (y1 + y2) / 2 < 0.60 and y2 - y1 >= 0.02 and 0.25 <= (x1 + x2) / 2 <= 0.75
 
 
-def decide(objects, zones, brightness=255):
+def decide(objects, zones, brightness=255, motion=None):
     """Decision for one frame, before smoothing."""
     objects = [o for o in objects if o.confidence >= MIN_CONFIDENCE and len(o.history) >= MIN_FRAMES]
     lights = {o.color for o in objects if o.name == "traffic light" and relevant_light(o)}
@@ -74,24 +86,28 @@ def decide(objects, zones, brightness=255):
     path = [(o, d) for o, z, d in road if z == "path"]
     side = [(o, d) for o, z, d in road if z == "side"]
     label = lambda o: "pedestrian" if o.name == "person" else o.name
+    stopped = motion is not None and motion < STOPPED
+    in_view = len(road)
 
     # 1. STOP
     for o, d in path:
         if o.name == "person" and d in ("NEAR", "MID"):
             return Decision(STOP, f"pedestrian in path, {d.lower()}")
     for o, d in path:
-        if o.name in ("car", "truck") and d == "NEAR":
+        if o.name in ("car", "truck") and d == "NEAR" and (stopped or motion is None or not NEAR_SLOWS):
             return Decision(STOP, f"{o.name} in path, near")
     for o, d in path:
         if d == "MID" and approaching_fast(o):
             return Decision(STOP, f"{label(o)} in path, approaching fast")
     if "red" in lights:
         return Decision(STOP, "red light ahead")
+    if stopped and not ("green" in lights and not path):
+        return Decision(STOP, "our car is standing still")
 
     # 2. SLOW DOWN
     for o, d in path:
-        if d == "MID":
-            return Decision(SLOW, f"{o.name} in path, medium distance")
+        if d == "NEAR" or (d == "MID" and MID_SLOWS):
+            return Decision(SLOW, f"{o.name} in path, {'near' if d == 'NEAR' else 'medium distance'}")
     for o, d in path:
         if approaching_fast(o):
             return Decision(SLOW, f"{label(o)} far ahead, approaching fast")
@@ -101,8 +117,12 @@ def decide(objects, zones, brightness=255):
         return Decision(SLOW, "pedestrian moving towards the path" if crossing else "pedestrian at the side")
     if "yellow" in lights:
         return Decision(SLOW, "yellow light ahead")
-    if len(path) + len(side) >= CROWD:
-        return Decision(SLOW, f"crowded scene, {len(path) + len(side)} objects")
+    close = [o for o, d in path + side if d != "FAR"]      # far parked cars do not make a scene crowded
+    if len(close) >= CROWD:
+        return Decision(SLOW, f"crowded scene, {len(close)} objects close by")
+
+    if in_view >= BUSY:
+        return Decision(SLOW, f"busy road, {in_view} road users in view")
 
     # 3. MAINTAIN
     if path:
@@ -112,6 +132,9 @@ def decide(objects, zones, brightness=255):
     unsure = objects and sum(o.confidence for o in objects) / len(objects) < LOW_AVERAGE
     if brightness < DARK_FRAME or unsure:
         return Decision(MAINTAIN, "path clear, but low visibility")
+
+    if in_view > SPEED_MAX:
+        return Decision(MAINTAIN, "path clear, other road users nearby")
 
     # 4. SPEED UP. A green light is not needed and never forces this.
     return Decision(SPEED, "road clear")

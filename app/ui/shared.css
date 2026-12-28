@@ -1,0 +1,16 @@
+:host, .wrap {--bg:#FCF7EF; --card:#fff; --ink:#3B2A25; --muted:#6E5F5A; --line:#EBDDCF; --accent:#F2A985; --road:#3B2A25;
+  color: var(--ink); font-family: Overpass, "Segoe UI", sans-serif; font-variant-numeric: tabular-nums;}
+.wrap {container-type: inline-size; line-height: 1.4; font-size: 15px;}
+.wrap *, .wrap *::before {box-sizing: border-box;}
+.wrap h2, .wrap h3, .wrap p {margin: 0;}
+.wrap h2 {font-size: 20px; font-weight: 800; letter-spacing: -.01em;}
+.wrap h3 {font-size: 16px; font-weight: 700;}
+.muted {color: var(--muted);}
+.sign {display: block; width: 100%; height: auto; font-family: Overpass, "Segoe UI", sans-serif;}
+button {font: inherit; color: inherit; cursor: pointer;}
+button:focus-visible, [tabindex]:focus-visible {outline: 3px solid #B5583A; outline-offset: 2px;}
+.seg {display: inline-flex; background: #FADFCF; border-radius: 6px; padding: 3px;}
+.seg button {border: 0; background: none; padding: 5px 12px 4px; border-radius: 4px; font-weight: 600; font-size: 14px; color: var(--muted);}
+.seg button:hover {color: var(--ink);}
+.seg button[aria-pressed=true] {background: var(--card); color: var(--ink); box-shadow: 0 1px 2px rgba(59,42,37,.18);}
+@media (prefers-reduced-motion: reduce) {.wrap * {animation: none !important; transition: none !important;}}

@@ -1,0 +1,10 @@
+group,segments,accuracy
+all,100,0.58
+day,64,0.625
+night,36,0.5
+labelled MAINTAIN,24,0.125
+labelled SLOW DOWN,44,0.705
+labelled SPEED UP,3,0.0
+labelled STOP,29,0.828
+"system speed (FPS, mean)",59239,26.9
+"system speed (FPS, slowest 5% of frames)",59239,11.9
