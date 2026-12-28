@@ -1,0 +1,21 @@
+Frozen before any round 5 clip was cut or labelled. Decision step: src/scene_decision.py, trained on rounds 1 to 4.
+Development figures, held-out videos, live: 0.571 on rounds 3 and 4, 0.552 on the round 4 part.
+Decided beforehand: same labelling guide and method as round 4 (two separate labels, the pair settles differences without seeing the system's output); scored once on all 100.
+Compared on the same segments with the first rules and with the guide rules of round 4. Reported whatever the result. The app changes to this version only if it scores higher than the guide rules.
+Sun Dec 27 19:52:03 PST 2026
+a9687a38efae56072de3af0692d7e92ca417179b0a03daa905b49c4f4ad572f2 *models/yolov8s_bdd.pt
+cd0b9298dbc2cc1f3ab92fd615e1577418772acd569c24b0840426885e5fd8ac *models/light_color.pt
+e47d379e2bad29ae4aa9f2ec48a5955643862609d6f316918750b99ff94cd971 *models/scene_model.npz
+b3dcbe48b099785de1efdc25631afc0bdbaa9f7b783a2a589c9df75fcfbaf7f1 *src/advisor.py
+161edc8971511eb914566aa7cb5b0cfe0300e6929d1285270fbc5a6d1cea87bd *src/scene_decision.py
+f7174935e7b40e4213dab01326e011f3882a7cbacf8ffbcfd7208c7fd2ccd307 *src/guide_rules.py
+2f6eb6c21c98a775dd6722da4f6fdaef410220299678c04bdc1127556a7ac394 *src/features.py
+0952d55625c3db64c3698ba62f42baec7456392b41cef4630073751b34e3591d *src/ego_motion.py
+77e21f5d2808b117a6e484c57b23b8e4c43e43055c0b2575361a39c960f06a4b *src/rules.py
+71034b4f634f6a08dc004c85b755e2fedad839fa8917f5ebdedba2fb7b0cc6cd *src/smoothing.py
+e2c4a8cf1b09739f9f566d85b91060b544c193353c8eca7c10fc92f901496cf5 *src/zones.py
+f2f6163d48afe6bbdac0f2102a60a506d3d28083dc4d202cf0f249b1b42973e7 *src/light_classifier.py
+ccd4db4b7de20fa0eba3c077f2de7cdb78527b6a6c04f89436317e1a19b0764e *src/eval_advisory.py
+ed801bf46b7393e4009c55249edc7b2ce1ce3bcd52d27e7eb3b752cf4941e873 *src/labels_round4.py
+a9ec0608faa838e62d5381e3f46808381a32d81d95d17478837559a32f6fbaf2 *src/run_videos.py
+a19ac74f5a16d39b83597f4179e109f129ab19e7446ec1faa2bc147e39a93a0b *data/videos/segments_round5.csv
