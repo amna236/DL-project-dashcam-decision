@@ -1,0 +1,4 @@
+measure,accuracy
+"held-out accuracy, all 200 segments",0.718
+"held-out, round 1 part",0.71
+"held-out, round 2 part",0.727
