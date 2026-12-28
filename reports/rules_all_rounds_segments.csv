@@ -1,0 +1,401 @@
+segment,light,advisory,system,round,correct
+seg_101,day,STOP,SLOW DOWN,2,False
+seg_102,day,MAINTAIN,SLOW DOWN,2,False
+seg_103,day,STOP,STOP,2,True
+seg_104,night,STOP,STOP,2,True
+seg_105,night,STOP,STOP,2,True
+seg_106,day,STOP,STOP,2,True
+seg_107,night,SLOW DOWN,STOP,2,False
+seg_108,day,STOP,STOP,2,True
+seg_109,day,STOP,STOP,2,True
+seg_110,day,SLOW DOWN,SLOW DOWN,2,True
+seg_111,night,SLOW DOWN,SLOW DOWN,2,True
+seg_112,day,STOP,STOP,2,True
+seg_113,day,MAINTAIN,STOP,2,False
+seg_114,night,MAINTAIN,SLOW DOWN,2,False
+seg_115,night,MAINTAIN,MAINTAIN,2,True
+seg_116,night,MAINTAIN,SLOW DOWN,2,False
+seg_117,day,SLOW DOWN,SLOW DOWN,2,True
+seg_118,night,MAINTAIN,SLOW DOWN,2,False
+seg_119,day,SLOW DOWN,SLOW DOWN,2,True
+seg_120,day,SLOW DOWN,STOP,2,False
+seg_121,day,SPEED UP,SLOW DOWN,2,False
+seg_122,day,SLOW DOWN,SLOW DOWN,2,True
+seg_123,day,MAINTAIN,SLOW DOWN,2,False
+seg_124,day,SLOW DOWN,SLOW DOWN,2,True
+seg_125,night,STOP,STOP,2,True
+seg_126,night,MAINTAIN,STOP,2,False
+seg_127,day,MAINTAIN,SLOW DOWN,2,False
+seg_128,day,STOP,STOP,2,True
+seg_129,day,SLOW DOWN,SPEED UP,2,False
+seg_130,day,SLOW DOWN,SLOW DOWN,2,True
+seg_131,day,STOP,STOP,2,True
+seg_132,day,STOP,STOP,2,True
+seg_133,day,SLOW DOWN,SLOW DOWN,2,True
+seg_134,day,MAINTAIN,SLOW DOWN,2,False
+seg_135,night,SLOW DOWN,SLOW DOWN,2,True
+seg_136,night,SPEED UP,STOP,2,False
+seg_137,night,STOP,STOP,2,True
+seg_138,day,SLOW DOWN,SLOW DOWN,2,True
+seg_139,night,SLOW DOWN,SLOW DOWN,2,True
+seg_140,day,STOP,STOP,2,True
+seg_141,day,STOP,SLOW DOWN,2,False
+seg_142,day,SLOW DOWN,STOP,2,False
+seg_143,night,MAINTAIN,STOP,2,False
+seg_144,night,SLOW DOWN,SLOW DOWN,2,True
+seg_145,night,STOP,SLOW DOWN,2,False
+seg_146,day,SLOW DOWN,SLOW DOWN,2,True
+seg_147,day,SLOW DOWN,STOP,2,False
+seg_148,night,STOP,SLOW DOWN,2,False
+seg_149,day,STOP,STOP,2,True
+seg_150,day,MAINTAIN,STOP,2,False
+seg_151,day,SPEED UP,MAINTAIN,2,False
+seg_152,day,SLOW DOWN,SLOW DOWN,2,True
+seg_153,day,MAINTAIN,SLOW DOWN,2,False
+seg_154,day,SLOW DOWN,SLOW DOWN,2,True
+seg_155,day,STOP,STOP,2,True
+seg_156,night,MAINTAIN,STOP,2,False
+seg_157,day,STOP,STOP,2,True
+seg_158,day,SLOW DOWN,STOP,2,False
+seg_159,day,SLOW DOWN,STOP,2,False
+seg_160,day,SLOW DOWN,SLOW DOWN,2,True
+seg_161,night,SLOW DOWN,STOP,2,False
+seg_162,night,MAINTAIN,SLOW DOWN,2,False
+seg_163,day,SLOW DOWN,SLOW DOWN,2,True
+seg_164,night,SLOW DOWN,SLOW DOWN,2,True
+seg_165,day,MAINTAIN,SLOW DOWN,2,False
+seg_166,night,SLOW DOWN,SLOW DOWN,2,True
+seg_167,day,STOP,STOP,2,True
+seg_168,day,SLOW DOWN,SLOW DOWN,2,True
+seg_169,day,SLOW DOWN,SLOW DOWN,2,True
+seg_170,night,STOP,STOP,2,True
+seg_171,day,SLOW DOWN,STOP,2,False
+seg_172,day,SLOW DOWN,SLOW DOWN,2,True
+seg_173,day,STOP,STOP,2,True
+seg_174,day,MAINTAIN,SLOW DOWN,2,False
+seg_175,night,MAINTAIN,MAINTAIN,2,True
+seg_176,night,SLOW DOWN,SLOW DOWN,2,True
+seg_177,day,STOP,STOP,2,True
+seg_178,night,MAINTAIN,STOP,2,False
+seg_179,night,MAINTAIN,SLOW DOWN,2,False
+seg_180,day,SLOW DOWN,STOP,2,False
+seg_181,day,STOP,STOP,2,True
+seg_182,day,STOP,STOP,2,True
+seg_183,day,SLOW DOWN,SLOW DOWN,2,True
+seg_184,day,SLOW DOWN,SLOW DOWN,2,True
+seg_185,day,STOP,STOP,2,True
+seg_186,day,SLOW DOWN,SLOW DOWN,2,True
+seg_187,day,SLOW DOWN,SLOW DOWN,2,True
+seg_188,night,MAINTAIN,MAINTAIN,2,True
+seg_189,night,STOP,SLOW DOWN,2,False
+seg_190,day,SLOW DOWN,SLOW DOWN,2,True
+seg_191,day,MAINTAIN,SLOW DOWN,2,False
+seg_192,day,MAINTAIN,SLOW DOWN,2,False
+seg_193,day,SLOW DOWN,SLOW DOWN,2,True
+seg_194,day,SLOW DOWN,STOP,2,False
+seg_195,night,SLOW DOWN,STOP,2,False
+seg_196,night,SLOW DOWN,STOP,2,False
+seg_197,night,STOP,STOP,2,True
+seg_198,night,MAINTAIN,SLOW DOWN,2,False
+seg_199,night,SLOW DOWN,SLOW DOWN,2,True
+seg_200,night,SLOW DOWN,SLOW DOWN,2,True
+seg_201,day,STOP,STOP,3,True
+seg_202,day,SLOW DOWN,SLOW DOWN,3,True
+seg_203,day,SPEED UP,SLOW DOWN,3,False
+seg_204,night,MAINTAIN,SLOW DOWN,3,False
+seg_205,day,SPEED UP,SLOW DOWN,3,False
+seg_206,day,SPEED UP,SLOW DOWN,3,False
+seg_207,night,SPEED UP,SLOW DOWN,3,False
+seg_208,day,STOP,STOP,3,True
+seg_209,night,SLOW DOWN,STOP,3,False
+seg_210,night,STOP,STOP,3,True
+seg_211,night,STOP,STOP,3,True
+seg_212,day,MAINTAIN,SLOW DOWN,3,False
+seg_213,day,MAINTAIN,STOP,3,False
+seg_214,night,SPEED UP,SLOW DOWN,3,False
+seg_215,day,STOP,STOP,3,True
+seg_216,night,SPEED UP,SLOW DOWN,3,False
+seg_217,day,STOP,SLOW DOWN,3,False
+seg_218,night,STOP,SLOW DOWN,3,False
+seg_219,night,MAINTAIN,SLOW DOWN,3,False
+seg_220,night,SPEED UP,SLOW DOWN,3,False
+seg_221,day,MAINTAIN,SLOW DOWN,3,False
+seg_222,day,SLOW DOWN,SLOW DOWN,3,True
+seg_223,night,STOP,SLOW DOWN,3,False
+seg_224,day,STOP,STOP,3,True
+seg_225,night,SPEED UP,SLOW DOWN,3,False
+seg_226,day,SPEED UP,SLOW DOWN,3,False
+seg_227,day,STOP,SLOW DOWN,3,False
+seg_228,day,STOP,STOP,3,True
+seg_229,night,MAINTAIN,SLOW DOWN,3,False
+seg_230,night,SPEED UP,SLOW DOWN,3,False
+seg_231,day,STOP,STOP,3,True
+seg_232,day,MAINTAIN,SLOW DOWN,3,False
+seg_233,night,MAINTAIN,SLOW DOWN,3,False
+seg_234,day,MAINTAIN,SLOW DOWN,3,False
+seg_235,night,STOP,SLOW DOWN,3,False
+seg_236,night,SPEED UP,MAINTAIN,3,False
+seg_237,day,STOP,STOP,3,True
+seg_238,day,STOP,SLOW DOWN,3,False
+seg_239,day,MAINTAIN,SLOW DOWN,3,False
+seg_240,day,MAINTAIN,SLOW DOWN,3,False
+seg_241,night,MAINTAIN,MAINTAIN,3,True
+seg_242,night,STOP,STOP,3,True
+seg_243,day,SLOW DOWN,SLOW DOWN,3,True
+seg_244,day,STOP,SLOW DOWN,3,False
+seg_245,day,STOP,STOP,3,True
+seg_246,day,SLOW DOWN,STOP,3,False
+seg_247,day,STOP,STOP,3,True
+seg_248,day,MAINTAIN,SLOW DOWN,3,False
+seg_249,night,STOP,STOP,3,True
+seg_250,day,SPEED UP,SLOW DOWN,3,False
+seg_251,day,MAINTAIN,SLOW DOWN,3,False
+seg_252,night,STOP,STOP,3,True
+seg_253,day,MAINTAIN,SLOW DOWN,3,False
+seg_254,day,STOP,STOP,3,True
+seg_255,day,STOP,STOP,3,True
+seg_256,night,SPEED UP,SLOW DOWN,3,False
+seg_257,day,MAINTAIN,SLOW DOWN,3,False
+seg_258,day,STOP,STOP,3,True
+seg_259,night,STOP,STOP,3,True
+seg_260,night,MAINTAIN,SLOW DOWN,3,False
+seg_261,night,SLOW DOWN,STOP,3,False
+seg_262,day,MAINTAIN,SLOW DOWN,3,False
+seg_263,night,STOP,STOP,3,True
+seg_264,day,SLOW DOWN,SLOW DOWN,3,True
+seg_265,day,SLOW DOWN,SLOW DOWN,3,True
+seg_266,day,STOP,SLOW DOWN,3,False
+seg_267,night,MAINTAIN,STOP,3,False
+seg_268,night,SPEED UP,SLOW DOWN,3,False
+seg_269,night,STOP,STOP,3,True
+seg_270,night,SPEED UP,MAINTAIN,3,False
+seg_271,day,STOP,SLOW DOWN,3,False
+seg_272,day,MAINTAIN,SLOW DOWN,3,False
+seg_273,day,SLOW DOWN,SLOW DOWN,3,True
+seg_274,day,SLOW DOWN,SLOW DOWN,3,True
+seg_275,night,MAINTAIN,STOP,3,False
+seg_276,day,STOP,SLOW DOWN,3,False
+seg_277,day,SLOW DOWN,SLOW DOWN,3,True
+seg_278,day,STOP,STOP,3,True
+seg_279,night,SPEED UP,SLOW DOWN,3,False
+seg_280,day,MAINTAIN,SLOW DOWN,3,False
+seg_281,day,STOP,STOP,3,True
+seg_282,day,MAINTAIN,SLOW DOWN,3,False
+seg_283,night,STOP,STOP,3,True
+seg_284,day,SLOW DOWN,SLOW DOWN,3,True
+seg_285,night,STOP,STOP,3,True
+seg_286,day,SPEED UP,SLOW DOWN,3,False
+seg_287,day,STOP,STOP,3,True
+seg_288,day,STOP,SLOW DOWN,3,False
+seg_289,night,SPEED UP,SLOW DOWN,3,False
+seg_290,night,SLOW DOWN,SLOW DOWN,3,True
+seg_291,night,STOP,STOP,3,True
+seg_292,day,MAINTAIN,SLOW DOWN,3,False
+seg_293,day,STOP,STOP,3,True
+seg_294,day,SPEED UP,SLOW DOWN,3,False
+seg_295,night,SPEED UP,SLOW DOWN,3,False
+seg_296,night,MAINTAIN,SLOW DOWN,3,False
+seg_297,night,SPEED UP,STOP,3,False
+seg_298,day,MAINTAIN,SLOW DOWN,3,False
+seg_299,day,STOP,STOP,3,True
+seg_300,day,STOP,SLOW DOWN,3,False
+seg_301,day,MAINTAIN,SLOW DOWN,4,False
+seg_302,day,MAINTAIN,SLOW DOWN,4,False
+seg_303,day,SPEED UP,SLOW DOWN,4,False
+seg_304,day,STOP,SLOW DOWN,4,False
+seg_305,day,SPEED UP,SLOW DOWN,4,False
+seg_306,night,SPEED UP,SLOW DOWN,4,False
+seg_307,day,SLOW DOWN,STOP,4,False
+seg_308,night,STOP,STOP,4,True
+seg_309,day,SLOW DOWN,STOP,4,False
+seg_310,day,MAINTAIN,SLOW DOWN,4,False
+seg_311,night,SPEED UP,STOP,4,False
+seg_312,day,MAINTAIN,SLOW DOWN,4,False
+seg_313,day,STOP,SPEED UP,4,False
+seg_314,night,MAINTAIN,SLOW DOWN,4,False
+seg_315,night,SPEED UP,SLOW DOWN,4,False
+seg_316,day,MAINTAIN,STOP,4,False
+seg_317,day,STOP,STOP,4,True
+seg_318,day,STOP,STOP,4,True
+seg_319,day,MAINTAIN,STOP,4,False
+seg_320,night,STOP,STOP,4,True
+seg_321,day,SLOW DOWN,SLOW DOWN,4,True
+seg_322,day,STOP,STOP,4,True
+seg_323,day,STOP,STOP,4,True
+seg_324,night,MAINTAIN,SLOW DOWN,4,False
+seg_325,day,STOP,STOP,4,True
+seg_326,night,SLOW DOWN,STOP,4,False
+seg_327,day,STOP,STOP,4,True
+seg_328,night,STOP,STOP,4,True
+seg_329,day,MAINTAIN,SPEED UP,4,False
+seg_330,day,MAINTAIN,SLOW DOWN,4,False
+seg_331,night,SLOW DOWN,SLOW DOWN,4,True
+seg_332,night,SLOW DOWN,SLOW DOWN,4,True
+seg_333,day,MAINTAIN,SPEED UP,4,False
+seg_334,day,STOP,SLOW DOWN,4,False
+seg_335,night,SPEED UP,SLOW DOWN,4,False
+seg_336,night,STOP,STOP,4,True
+seg_337,night,SLOW DOWN,SLOW DOWN,4,True
+seg_338,night,MAINTAIN,SLOW DOWN,4,False
+seg_339,night,MAINTAIN,SLOW DOWN,4,False
+seg_340,night,SLOW DOWN,STOP,4,False
+seg_341,day,SLOW DOWN,STOP,4,False
+seg_342,day,SLOW DOWN,SLOW DOWN,4,True
+seg_343,day,MAINTAIN,SLOW DOWN,4,False
+seg_344,day,STOP,STOP,4,True
+seg_345,night,SPEED UP,SLOW DOWN,4,False
+seg_346,day,SLOW DOWN,SLOW DOWN,4,True
+seg_347,day,STOP,STOP,4,True
+seg_348,day,MAINTAIN,SLOW DOWN,4,False
+seg_349,day,SLOW DOWN,SLOW DOWN,4,True
+seg_350,day,SLOW DOWN,SLOW DOWN,4,True
+seg_351,day,SLOW DOWN,SLOW DOWN,4,True
+seg_352,day,STOP,STOP,4,True
+seg_353,day,SPEED UP,SLOW DOWN,4,False
+seg_354,day,SLOW DOWN,SLOW DOWN,4,True
+seg_355,day,SLOW DOWN,SLOW DOWN,4,True
+seg_356,day,STOP,SLOW DOWN,4,False
+seg_357,night,MAINTAIN,SLOW DOWN,4,False
+seg_358,day,SLOW DOWN,SLOW DOWN,4,True
+seg_359,day,STOP,STOP,4,True
+seg_360,day,SLOW DOWN,SLOW DOWN,4,True
+seg_361,day,MAINTAIN,SLOW DOWN,4,False
+seg_362,day,MAINTAIN,STOP,4,False
+seg_363,night,SLOW DOWN,SLOW DOWN,4,True
+seg_364,day,SLOW DOWN,SLOW DOWN,4,True
+seg_365,night,MAINTAIN,STOP,4,False
+seg_366,night,MAINTAIN,STOP,4,False
+seg_367,day,SLOW DOWN,SLOW DOWN,4,True
+seg_368,day,MAINTAIN,SLOW DOWN,4,False
+seg_369,day,SPEED UP,SLOW DOWN,4,False
+seg_370,day,STOP,STOP,4,True
+seg_371,night,SPEED UP,MAINTAIN,4,False
+seg_372,day,MAINTAIN,SLOW DOWN,4,False
+seg_373,day,MAINTAIN,SLOW DOWN,4,False
+seg_374,night,STOP,STOP,4,True
+seg_375,day,MAINTAIN,SLOW DOWN,4,False
+seg_376,day,MAINTAIN,SLOW DOWN,4,False
+seg_377,night,STOP,STOP,4,True
+seg_378,day,SLOW DOWN,SLOW DOWN,4,True
+seg_379,night,STOP,STOP,4,True
+seg_380,day,MAINTAIN,SLOW DOWN,4,False
+seg_381,night,SPEED UP,MAINTAIN,4,False
+seg_382,day,MAINTAIN,SLOW DOWN,4,False
+seg_383,day,STOP,STOP,4,True
+seg_384,day,STOP,STOP,4,True
+seg_385,day,SLOW DOWN,SLOW DOWN,4,True
+seg_386,night,MAINTAIN,STOP,4,False
+seg_387,night,SLOW DOWN,STOP,4,False
+seg_388,day,SPEED UP,SLOW DOWN,4,False
+seg_389,day,SLOW DOWN,SLOW DOWN,4,True
+seg_390,night,SLOW DOWN,STOP,4,False
+seg_391,day,MAINTAIN,SLOW DOWN,4,False
+seg_392,day,MAINTAIN,SLOW DOWN,4,False
+seg_393,night,MAINTAIN,SLOW DOWN,4,False
+seg_394,day,MAINTAIN,SLOW DOWN,4,False
+seg_395,night,SPEED UP,SLOW DOWN,4,False
+seg_396,day,STOP,STOP,4,True
+seg_397,day,SLOW DOWN,SLOW DOWN,4,True
+seg_398,day,MAINTAIN,SLOW DOWN,4,False
+seg_399,day,STOP,STOP,4,True
+seg_400,day,MAINTAIN,SLOW DOWN,4,False
+seg_401,day,STOP,STOP,5,True
+seg_402,night,STOP,SLOW DOWN,5,False
+seg_403,night,MAINTAIN,SLOW DOWN,5,False
+seg_404,night,SLOW DOWN,SLOW DOWN,5,True
+seg_405,day,MAINTAIN,SLOW DOWN,5,False
+seg_406,night,MAINTAIN,SLOW DOWN,5,False
+seg_407,day,SLOW DOWN,SLOW DOWN,5,True
+seg_408,night,SLOW DOWN,SLOW DOWN,5,True
+seg_409,night,SLOW DOWN,SLOW DOWN,5,True
+seg_410,day,STOP,STOP,5,True
+seg_411,night,MAINTAIN,SLOW DOWN,5,False
+seg_412,night,SLOW DOWN,SLOW DOWN,5,True
+seg_413,night,SLOW DOWN,SLOW DOWN,5,True
+seg_414,day,STOP,STOP,5,True
+seg_415,night,STOP,STOP,5,True
+seg_416,night,MAINTAIN,MAINTAIN,5,True
+seg_417,night,MAINTAIN,STOP,5,False
+seg_418,night,MAINTAIN,SLOW DOWN,5,False
+seg_419,night,MAINTAIN,SLOW DOWN,5,False
+seg_420,night,MAINTAIN,SLOW DOWN,5,False
+seg_421,day,MAINTAIN,SLOW DOWN,5,False
+seg_422,day,SLOW DOWN,SLOW DOWN,5,True
+seg_423,day,SLOW DOWN,STOP,5,False
+seg_424,day,STOP,STOP,5,True
+seg_425,night,SLOW DOWN,SLOW DOWN,5,True
+seg_426,night,MAINTAIN,SLOW DOWN,5,False
+seg_427,day,STOP,STOP,5,True
+seg_428,day,SLOW DOWN,STOP,5,False
+seg_429,night,MAINTAIN,SLOW DOWN,5,False
+seg_430,day,SPEED UP,STOP,5,False
+seg_431,day,SPEED UP,SLOW DOWN,5,False
+seg_432,night,MAINTAIN,MAINTAIN,5,True
+seg_433,day,SPEED UP,SPEED UP,5,True
+seg_434,day,SLOW DOWN,SLOW DOWN,5,True
+seg_435,day,SLOW DOWN,STOP,5,False
+seg_436,day,STOP,SLOW DOWN,5,False
+seg_437,day,STOP,STOP,5,True
+seg_438,night,MAINTAIN,SLOW DOWN,5,False
+seg_439,day,SLOW DOWN,STOP,5,False
+seg_440,night,MAINTAIN,SLOW DOWN,5,False
+seg_441,night,STOP,STOP,5,True
+seg_442,night,SLOW DOWN,SLOW DOWN,5,True
+seg_443,night,SLOW DOWN,SLOW DOWN,5,True
+seg_444,day,SLOW DOWN,STOP,5,False
+seg_445,day,SLOW DOWN,SLOW DOWN,5,True
+seg_446,night,STOP,STOP,5,True
+seg_447,night,SLOW DOWN,SLOW DOWN,5,True
+seg_448,day,STOP,STOP,5,True
+seg_449,day,SLOW DOWN,SLOW DOWN,5,True
+seg_450,night,SLOW DOWN,SLOW DOWN,5,True
+seg_451,day,SLOW DOWN,SLOW DOWN,5,True
+seg_452,day,SPEED UP,SLOW DOWN,5,False
+seg_453,night,SLOW DOWN,SLOW DOWN,5,True
+seg_454,night,MAINTAIN,SLOW DOWN,5,False
+seg_455,day,SLOW DOWN,SLOW DOWN,5,True
+seg_456,day,STOP,SLOW DOWN,5,False
+seg_457,day,MAINTAIN,STOP,5,False
+seg_458,night,MAINTAIN,SLOW DOWN,5,False
+seg_459,day,SLOW DOWN,SLOW DOWN,5,True
+seg_460,day,STOP,STOP,5,True
+seg_461,day,SLOW DOWN,SLOW DOWN,5,True
+seg_462,night,STOP,STOP,5,True
+seg_463,night,MAINTAIN,STOP,5,False
+seg_464,day,MAINTAIN,STOP,5,False
+seg_465,night,SLOW DOWN,SPEED UP,5,False
+seg_466,night,MAINTAIN,MAINTAIN,5,True
+seg_467,night,SLOW DOWN,SLOW DOWN,5,True
+seg_468,night,MAINTAIN,SLOW DOWN,5,False
+seg_469,day,SLOW DOWN,SLOW DOWN,5,True
+seg_470,night,SLOW DOWN,SLOW DOWN,5,True
+seg_471,night,STOP,STOP,5,True
+seg_472,day,SLOW DOWN,SLOW DOWN,5,True
+seg_473,night,STOP,STOP,5,True
+seg_474,night,MAINTAIN,STOP,5,False
+seg_475,night,SLOW DOWN,STOP,5,False
+seg_476,night,MAINTAIN,SLOW DOWN,5,False
+seg_477,night,SLOW DOWN,SLOW DOWN,5,True
+seg_478,night,MAINTAIN,STOP,5,False
+seg_479,day,SPEED UP,SLOW DOWN,5,False
+seg_480,day,STOP,STOP,5,True
+seg_481,day,SPEED UP,SLOW DOWN,5,False
+seg_482,day,STOP,STOP,5,True
+seg_483,day,SLOW DOWN,STOP,5,False
+seg_484,night,STOP,STOP,5,True
+seg_485,day,SLOW DOWN,SLOW DOWN,5,True
+seg_486,night,STOP,SLOW DOWN,5,False
+seg_487,day,STOP,STOP,5,True
+seg_488,night,MAINTAIN,MAINTAIN,5,True
+seg_489,day,SLOW DOWN,SLOW DOWN,5,True
+seg_490,day,MAINTAIN,SLOW DOWN,5,False
+seg_491,night,MAINTAIN,SLOW DOWN,5,False
+seg_492,day,STOP,STOP,5,True
+seg_493,night,SPEED UP,SLOW DOWN,5,False
+seg_494,day,SLOW DOWN,SLOW DOWN,5,True
+seg_495,day,SLOW DOWN,SLOW DOWN,5,True
+seg_496,night,MAINTAIN,SLOW DOWN,5,False
+seg_497,night,MAINTAIN,SLOW DOWN,5,False
+seg_498,night,SLOW DOWN,SLOW DOWN,5,True
+seg_499,night,MAINTAIN,SLOW DOWN,5,False
+seg_500,night,MAINTAIN,MAINTAIN,5,True
