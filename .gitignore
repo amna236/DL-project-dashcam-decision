@@ -3,9 +3,8 @@ data/raw/
 data/downloads/
 data/processed/
 
-# Models and training logs
-models/*.pt
-models/*.onnx
+# Training logs. Trained models (each under 50 MB) are kept; the COCO weights download themselves.
+models/yolov8s.pt
 runs/
 
 # Python
@@ -14,3 +13,12 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .claude/
+
+# Videos, labelling kits and demo clips (made from BDD100K, too large to upload)
+data/videos/
+data/labelling*/
+
+
+WEEK4_PROGRESS.md
+
+videos_to_test/

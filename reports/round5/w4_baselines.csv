@@ -1,0 +1,6 @@
+method,accuracy
+full system,0.39
+"car stopped: STOP, otherwise SLOW DOWN",0.5
+always SLOW DOWN,0.38
+rule-based version (round 2 system),0.55
+guide rules (round 4 system),0.44

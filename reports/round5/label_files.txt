@@ -1,0 +1,8 @@
+Round 5 label files, used as received on 27 Dec 2026 at the team leader's request.
+None of the four has the format the labelling page writes (three different formats), so they were not direct downloads from the page. The team leader confirmed on 27 Dec 2026, after scoring, that each member labelled their clips by hand.
+a81a099be0c812a2880bb6983da54769dee9afb2a70008dac19c044f41e6ca51 *data/labelling_round5/labels/labels5_Ahlam.csv
+a59493e93b136f8ba392c971b9a6ce9bde74c9c2619395e9498a8228ac155738 *data/labelling_round5/labels/labels5_Amna.csv
+3244a8a134a403067b04fa1895beb413fd057166cb820a789311510ed3b40fbf *data/labelling_round5/labels/labels5_Fatir.csv
+979d9612a685e8d0a3b1295e343f77451ea532ec03ff7581b2265e0cbd753399 *data/labelling_round5/labels/labels5_Zoya.csv
+c427944744a79b000e43082061b287420f2e5a9452b8e15884473990ca7ce427 *data/labelling_round5/labels/settled5.csv
+46726e22f0231cda24066dbe33463756c2cdbbf9a76ca35f5bdb20af6acd49b0 *data/labelling_round5/labels/final5.csv

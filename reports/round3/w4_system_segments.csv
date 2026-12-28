@@ -1,0 +1,101 @@
+segment,member,light,system,share,frames,reason
+seg_201,Zoya,day,SLOW DOWN,1.0,120,vehicle close at the side
+seg_202,Zoya,day,SLOW DOWN,1.0,120,busy road
+seg_203,Zoya,day,SLOW DOWN,1.0,120,scene calls for care
+seg_204,Zoya,night,SLOW DOWN,0.992,120,road users close to us
+seg_205,Zoya,day,SLOW DOWN,1.0,121,road users close to us
+seg_206,Zoya,day,SLOW DOWN,0.7,120,road users close to our path
+seg_207,Zoya,night,SLOW DOWN,0.667,120,road users close to us
+seg_208,Zoya,day,STOP,1.0,120,yellow light ahead
+seg_209,Zoya,night,MAINTAIN,0.692,120,traffic is far away
+seg_210,Zoya,night,STOP,0.725,120,red light ahead
+seg_211,Zoya,night,STOP,1.0,121,red light ahead
+seg_212,Zoya,day,SLOW DOWN,1.0,121,busy road
+seg_213,Zoya,day,SLOW DOWN,1.0,120,vehicle close at the side
+seg_214,Zoya,night,MAINTAIN,1.0,120,traffic is far away
+seg_215,Zoya,day,STOP,1.0,120,red light ahead
+seg_216,Zoya,night,MAINTAIN,1.0,121,traffic is far away
+seg_217,Zoya,day,SLOW DOWN,0.908,120,vehicle close at the side
+seg_218,Zoya,night,MAINTAIN,1.0,120,traffic is far away
+seg_219,Zoya,night,MAINTAIN,0.967,120,no red light
+seg_220,Zoya,night,MAINTAIN,1.0,120,traffic is far away
+seg_221,Zoya,day,SLOW DOWN,1.0,120,road users close to us
+seg_222,Zoya,day,STOP,0.868,121,pedestrian close by
+seg_223,Zoya,night,SLOW DOWN,1.0,120,road users close to us
+seg_224,Zoya,day,STOP,0.517,120,vehicle close ahead in our path
+seg_225,Zoya,night,MAINTAIN,1.0,120,traffic is far away
+seg_226,Ahlam,day,MAINTAIN,0.967,120,traffic is far away
+seg_227,Ahlam,day,SLOW DOWN,1.0,120,road users close to us
+seg_228,Ahlam,day,MAINTAIN,0.6,120,traffic is far away
+seg_229,Ahlam,night,MAINTAIN,0.9,120,no red light
+seg_230,Ahlam,night,SLOW DOWN,1.0,120,road users close to us
+seg_231,Ahlam,day,STOP,0.983,120,pedestrian close by
+seg_232,Ahlam,day,SLOW DOWN,1.0,120,road users close to us
+seg_233,Ahlam,night,SLOW DOWN,1.0,120,road users close to us
+seg_234,Ahlam,day,SLOW DOWN,1.0,121,road users close to us
+seg_235,Ahlam,night,STOP,0.45,120,red light ahead
+seg_236,Ahlam,night,MAINTAIN,1.0,120,traffic is far away
+seg_237,Ahlam,day,STOP,1.0,121,red light ahead
+seg_238,Ahlam,day,SLOW DOWN,0.775,120,road users close to our path
+seg_239,Ahlam,day,SLOW DOWN,1.0,120,busy road
+seg_240,Ahlam,day,SLOW DOWN,1.0,121,vehicle close at the side
+seg_241,Ahlam,night,MAINTAIN,1.0,120,traffic is far away
+seg_242,Ahlam,night,SLOW DOWN,0.633,120,road users close to us
+seg_243,Ahlam,day,SLOW DOWN,1.0,120,scene calls for care
+seg_244,Ahlam,day,SLOW DOWN,0.686,121,road users close to us
+seg_245,Ahlam,day,SLOW DOWN,0.883,120,busy road
+seg_246,Ahlam,day,STOP,0.719,121,red light ahead
+seg_247,Ahlam,day,STOP,1.0,121,pedestrian close by
+seg_248,Ahlam,day,SLOW DOWN,1.0,121,scene calls for care
+seg_249,Ahlam,night,STOP,1.0,120,red light ahead
+seg_250,Ahlam,day,SLOW DOWN,1.0,120,busy road
+seg_251,Amna,day,SLOW DOWN,1.0,121,busy road
+seg_252,Amna,night,SLOW DOWN,1.0,120,road users close to us
+seg_253,Amna,day,SLOW DOWN,1.0,121,road users close to us
+seg_254,Amna,day,STOP,1.0,119,our car is standing still or very slow
+seg_255,Amna,day,STOP,1.0,120,red light ahead
+seg_256,Amna,night,MAINTAIN,1.0,121,traffic is far away
+seg_257,Amna,day,SLOW DOWN,1.0,120,busy road
+seg_258,Amna,day,STOP,1.0,119,our car is standing still or very slow
+seg_259,Amna,night,STOP,1.0,121,red light ahead
+seg_260,Amna,night,MAINTAIN,1.0,120,no red light
+seg_261,Amna,night,MAINTAIN,1.0,120,traffic is far away
+seg_262,Amna,day,MAINTAIN,0.876,121,traffic is far away
+seg_263,Amna,night,STOP,0.95,120,red light ahead
+seg_264,Amna,day,MAINTAIN,0.504,121,traffic is far away
+seg_265,Amna,day,STOP,1.0,121,yellow light ahead
+seg_266,Amna,day,SLOW DOWN,0.817,120,road users close to us
+seg_267,Amna,night,MAINTAIN,1.0,120,no red light
+seg_268,Amna,night,MAINTAIN,1.0,120,no red light
+seg_269,Amna,night,STOP,1.0,120,red light ahead
+seg_270,Amna,night,MAINTAIN,1.0,120,traffic is far away
+seg_271,Amna,day,STOP,0.75,120,road users close to us
+seg_272,Amna,day,SLOW DOWN,1.0,120,road users close to us
+seg_273,Amna,day,SLOW DOWN,0.675,120,road users close to us
+seg_274,Amna,day,SLOW DOWN,1.0,121,busy road
+seg_275,Amna,night,MAINTAIN,1.0,120,no red light
+seg_276,Fatir,day,STOP,0.785,121,yellow light ahead
+seg_277,Fatir,day,SLOW DOWN,0.842,120,road users close to us
+seg_278,Fatir,day,STOP,1.0,121,red light ahead
+seg_279,Fatir,night,STOP,0.7,120,vehicle close ahead in our path
+seg_280,Fatir,day,SLOW DOWN,1.0,120,road users close to us
+seg_281,Fatir,day,STOP,0.917,120,vehicle close ahead in our path
+seg_282,Fatir,day,SLOW DOWN,1.0,121,road users close to us
+seg_283,Fatir,night,STOP,1.0,120,yellow light ahead
+seg_284,Fatir,day,SLOW DOWN,1.0,121,road users close to us
+seg_285,Fatir,night,STOP,1.0,120,red light ahead
+seg_286,Fatir,day,SLOW DOWN,1.0,120,scene calls for care
+seg_287,Fatir,day,STOP,1.0,121,red light ahead
+seg_288,Fatir,day,SLOW DOWN,0.645,121,road users close to us
+seg_289,Fatir,night,MAINTAIN,1.0,120,no red light
+seg_290,Fatir,night,MAINTAIN,0.76,121,no red light
+seg_291,Fatir,night,SLOW DOWN,1.0,120,road users close to us
+seg_292,Fatir,day,SLOW DOWN,1.0,120,busy road
+seg_293,Fatir,day,STOP,1.0,121,yellow light ahead
+seg_294,Fatir,day,MAINTAIN,1.0,121,traffic is far away
+seg_295,Fatir,night,MAINTAIN,1.0,120,no red light
+seg_296,Fatir,night,SLOW DOWN,1.0,121,road users close to us
+seg_297,Fatir,night,SLOW DOWN,0.397,121,scene calls for care
+seg_298,Fatir,day,SLOW DOWN,1.0,121,road users close to us
+seg_299,Fatir,day,SLOW DOWN,0.851,121,road users close to us
+seg_300,Fatir,day,MAINTAIN,0.603,121,traffic is far away

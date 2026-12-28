@@ -1,0 +1,101 @@
+segment,member,light,system,share,frames,reason,advisory,note,correct
+seg_401,Zoya,day,STOP,1.0,120,our car is standing still,STOP,,True
+seg_402,Zoya,night,STOP,0.758,120,red light ahead,STOP,,True
+seg_403,Zoya,night,SLOW DOWN,0.883,120,getting closer to the vehicle ahead,MAINTAIN,,False
+seg_404,Ahlam,night,MAINTAIN,1.0,120,following the vehicle ahead,SLOW DOWN,,False
+seg_405,Ahlam,day,SLOW DOWN,1.0,120,busy road,MAINTAIN,,False
+seg_406,Amna,night,STOP,1.0,119,judged from the scene as a whole,MAINTAIN,,False
+seg_407,Zoya,day,MAINTAIN,0.608,120,following the vehicle ahead,SLOW DOWN,,False
+seg_408,Zoya,night,SPEED UP,0.934,121,judged from the scene as a whole,SLOW DOWN,,False
+seg_409,Zoya,night,MAINTAIN,1.0,121,traffic far ahead in our path,SLOW DOWN,,False
+seg_410,Ahlam,day,STOP,1.0,119,red light ahead,STOP,,True
+seg_411,Ahlam,night,SLOW DOWN,0.849,119,busy road,MAINTAIN,,False
+seg_412,Amna,night,MAINTAIN,0.959,121,following the vehicle ahead,SLOW DOWN,,False
+seg_413,Zoya,night,SPEED UP,0.719,121,our path is clear,SLOW DOWN,,False
+seg_414,Zoya,day,STOP,1.0,119,red light ahead,STOP,,True
+seg_415,Zoya,night,SLOW DOWN,0.658,120,vehicle ahead in our path,STOP,,False
+seg_416,Ahlam,night,SPEED UP,1.0,120,our path is clear,MAINTAIN,,False
+seg_417,Ahlam,night,SPEED UP,0.767,120,judged from the scene as a whole,MAINTAIN,,False
+seg_418,Amna,night,SPEED UP,0.533,120,judged from the scene as a whole,MAINTAIN,,False
+seg_419,Zoya,night,MAINTAIN,1.0,121,traffic far ahead in our path,MAINTAIN,,True
+seg_420,Zoya,night,SPEED UP,0.736,121,our path is clear,MAINTAIN,,False
+seg_421,Zoya,day,SLOW DOWN,1.0,120,busy road,MAINTAIN,,False
+seg_422,Ahlam,day,MAINTAIN,0.731,119,traffic far ahead in our path,SLOW DOWN,,False
+seg_423,Ahlam,day,STOP,1.0,120,red light ahead,SLOW DOWN,,False
+seg_424,Amna,day,STOP,1.0,120,red light ahead,STOP,,True
+seg_425,Zoya,night,SLOW DOWN,1.0,120,busy road,SLOW DOWN,,True
+seg_426,Zoya,night,SPEED UP,1.0,120,judged from the scene as a whole,MAINTAIN,,False
+seg_427,Zoya,day,STOP,1.0,120,red light ahead,STOP,,True
+seg_428,Ahlam,day,MAINTAIN,1.0,120,traffic far ahead in our path,SLOW DOWN,,False
+seg_429,Ahlam,night,SLOW DOWN,0.529,121,yellow light ahead,MAINTAIN,,False
+seg_430,Amna,day,MAINTAIN,0.496,121,traffic far ahead in our path,SPEED UP,,False
+seg_431,Zoya,day,MAINTAIN,0.512,121,traffic far ahead in our path,SPEED UP,,False
+seg_432,Zoya,night,SLOW DOWN,0.62,121,judged from the scene as a whole,MAINTAIN,,False
+seg_433,Zoya,day,MAINTAIN,1.0,119,following the vehicle ahead,SPEED UP,,False
+seg_434,Ahlam,day,STOP,0.62,121,vehicle right in front of us,SLOW DOWN,,False
+seg_435,Ahlam,day,SLOW DOWN,0.5,120,vehicle ahead in our path,SLOW DOWN,,True
+seg_436,Amna,day,STOP,0.625,120,vehicle right in front of us,STOP,,True
+seg_437,Zoya,day,STOP,1.0,120,vehicle right in front of us,STOP,,True
+seg_438,Zoya,night,SPEED UP,0.65,120,our path is clear,MAINTAIN,,False
+seg_439,Zoya,day,STOP,0.617,120,vehicle right in front of us,SLOW DOWN,,False
+seg_440,Ahlam,night,SPEED UP,0.717,120,our path is clear,MAINTAIN,,False
+seg_441,Ahlam,night,STOP,0.933,120,red light ahead,STOP,,True
+seg_442,Amna,night,SLOW DOWN,0.625,120,getting closer to the vehicle ahead,SLOW DOWN,,True
+seg_443,Zoya,night,STOP,0.875,120,judged from the scene as a whole,SLOW DOWN,,False
+seg_444,Zoya,day,MAINTAIN,0.75,120,following the vehicle ahead,SLOW DOWN,,False
+seg_445,Zoya,day,MAINTAIN,1.0,121,following the vehicle ahead,SLOW DOWN,,False
+seg_446,Ahlam,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_447,Ahlam,night,MAINTAIN,1.0,120,following the vehicle ahead,SLOW DOWN,,False
+seg_448,Amna,day,STOP,0.633,120,red light ahead,STOP,,True
+seg_449,Zoya,day,MAINTAIN,1.0,120,following the vehicle ahead,SLOW DOWN,,False
+seg_450,Zoya,night,SLOW DOWN,1.0,120,red light ahead,SLOW DOWN,,True
+seg_451,Zoya,day,STOP,1.0,120,judged from the scene as a whole,SLOW DOWN,,False
+seg_452,Ahlam,day,MAINTAIN,0.748,119,traffic far ahead in our path,SPEED UP,,False
+seg_453,Ahlam,night,SLOW DOWN,0.661,121,yellow light ahead,SLOW DOWN,,True
+seg_454,Amna,night,MAINTAIN,1.0,120,judged from the scene as a whole,MAINTAIN,,True
+seg_455,Zoya,day,MAINTAIN,0.967,121,traffic far ahead in our path,SLOW DOWN,,False
+seg_456,Zoya,day,MAINTAIN,0.612,121,following the vehicle ahead,STOP,,False
+seg_457,Zoya,day,MAINTAIN,0.75,120,following the vehicle ahead,MAINTAIN,,True
+seg_458,Ahlam,night,MAINTAIN,1.0,120,following the vehicle ahead,MAINTAIN,,True
+seg_459,Ahlam,day,STOP,0.917,120,vehicle right in front of us,SLOW DOWN,,False
+seg_460,Amna,day,STOP,1.0,121,red light ahead,STOP,,True
+seg_461,Zoya,day,SLOW DOWN,1.0,120,busy road,SLOW DOWN,,True
+seg_462,Zoya,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_463,Zoya,night,STOP,0.892,120,red light ahead,MAINTAIN,,False
+seg_464,Ahlam,day,STOP,1.0,120,red light ahead,MAINTAIN,,False
+seg_465,Ahlam,night,MAINTAIN,0.748,119,judged from the scene as a whole,SLOW DOWN,,False
+seg_466,Amna,night,MAINTAIN,0.525,120,judged from the scene as a whole,MAINTAIN,,True
+seg_467,Zoya,night,STOP,0.525,120,judged from the scene as a whole,SLOW DOWN,,False
+seg_468,Zoya,night,MAINTAIN,0.825,120,traffic far ahead in our path,MAINTAIN,,True
+seg_469,Zoya,day,MAINTAIN,1.0,121,following the vehicle ahead,SLOW DOWN,,False
+seg_470,Ahlam,night,SLOW DOWN,0.917,120,busy road,SLOW DOWN,,True
+seg_471,Ahlam,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_472,Amna,day,MAINTAIN,1.0,120,following the vehicle ahead,SLOW DOWN,,False
+seg_473,Zoya,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_474,Zoya,night,SLOW DOWN,0.777,121,yellow light ahead,MAINTAIN,,False
+seg_475,Zoya,night,STOP,1.0,121,red light ahead,SLOW DOWN,,False
+seg_476,Ahlam,night,SPEED UP,1.0,120,our path is clear,MAINTAIN,,False
+seg_477,Ahlam,night,SPEED UP,1.0,120,judged from the scene as a whole,SLOW DOWN,,False
+seg_478,Amna,night,STOP,0.725,120,red light ahead,MAINTAIN,,False
+seg_479,Zoya,day,SPEED UP,0.628,121,our path is clear,SPEED UP,,True
+seg_480,Zoya,day,STOP,1.0,121,red light ahead,STOP,,True
+seg_481,Zoya,day,MAINTAIN,1.0,121,following the vehicle ahead,SPEED UP,,False
+seg_482,Ahlam,day,STOP,1.0,120,red light ahead,STOP,,True
+seg_483,Ahlam,day,STOP,0.917,120,vehicle right in front of us,SLOW DOWN,,False
+seg_484,Amna,night,STOP,1.0,120,vehicle right in front of us,STOP,,True
+seg_485,Zoya,day,MAINTAIN,1.0,121,following the vehicle ahead,SLOW DOWN,,False
+seg_486,Zoya,night,STOP,1.0,120,vehicle right in front of us,STOP,,True
+seg_487,Zoya,day,STOP,1.0,120,red light ahead,STOP,,True
+seg_488,Ahlam,night,SPEED UP,0.958,119,our path is clear,MAINTAIN,,False
+seg_489,Ahlam,day,MAINTAIN,1.0,120,traffic far ahead in our path,SLOW DOWN,,False
+seg_490,Amna,day,SLOW DOWN,1.0,121,busy road,MAINTAIN,,False
+seg_491,Zoya,night,SLOW DOWN,1.0,120,busy road,MAINTAIN,,False
+seg_492,Zoya,day,STOP,0.75,120,red light ahead,STOP,,True
+seg_493,Zoya,night,SPEED UP,1.0,120,our path is clear,SPEED UP,,True
+seg_494,Ahlam,day,MAINTAIN,1.0,121,following the vehicle ahead,SLOW DOWN,,False
+seg_495,Ahlam,day,MAINTAIN,1.0,121,following the vehicle ahead,SLOW DOWN,,False
+seg_496,Amna,night,SPEED UP,0.86,121,judged from the scene as a whole,MAINTAIN,,False
+seg_497,Zoya,night,SPEED UP,0.926,121,judged from the scene as a whole,MAINTAIN,,False
+seg_498,Amna,night,SLOW DOWN,0.625,120,vehicle moving into our path,SLOW DOWN,,True
+seg_499,Zoya,night,MAINTAIN,1.0,119,traffic far ahead in our path,MAINTAIN,,True
+seg_500,Ahlam,night,MAINTAIN,0.5,120,traffic far ahead in our path,MAINTAIN,,True
