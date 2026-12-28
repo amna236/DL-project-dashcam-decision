@@ -1,0 +1,101 @@
+segment,member,light,system,share,frames,reason
+seg_001,Zoya,night,STOP,1.0,120,red light ahead
+seg_002,Zoya,night,STOP,1.0,120,red light ahead
+seg_003,Zoya,day,SPEED UP,1.0,121,road clear
+seg_004,Zoya,day,SLOW DOWN,0.55,120,"car far ahead, approaching fast"
+seg_005,Zoya,day,SPEED UP,1.0,120,road clear
+seg_006,Zoya,day,SPEED UP,1.0,120,road clear
+seg_007,Zoya,day,STOP,0.667,120,"pedestrian in path, near"
+seg_008,Zoya,day,SLOW DOWN,1.0,121,"car in path, medium distance"
+seg_009,Zoya,night,STOP,1.0,120,red light ahead
+seg_010,Zoya,day,SLOW DOWN,0.617,120,"car far ahead, approaching fast"
+seg_011,Zoya,day,SPEED UP,0.517,120,road clear
+seg_012,Zoya,night,STOP,1.0,121,red light ahead
+seg_013,Zoya,day,STOP,1.0,120,red light ahead
+seg_014,Zoya,day,STOP,1.0,120,red light ahead
+seg_015,Zoya,day,STOP,1.0,121,red light ahead
+seg_016,Zoya,day,SPEED UP,1.0,120,road clear
+seg_017,Zoya,day,SLOW DOWN,0.893,121,yellow light ahead
+seg_018,Zoya,night,STOP,0.417,120,"pedestrian in path, mid"
+seg_019,Zoya,day,MAINTAIN,0.483,120,car far ahead
+seg_020,Zoya,night,MAINTAIN,0.825,120,car far ahead
+seg_021,Zoya,night,MAINTAIN,0.57,121,car far ahead
+seg_022,Zoya,day,STOP,1.0,121,red light ahead
+seg_023,Zoya,day,MAINTAIN,0.95,120,car far ahead
+seg_024,Zoya,day,SLOW DOWN,0.719,121,yellow light ahead
+seg_025,Zoya,night,STOP,1.0,121,"car in path, near"
+seg_026,Ahlam,night,STOP,1.0,121,red light ahead
+seg_027,Ahlam,night,STOP,1.0,121,red light ahead
+seg_028,Ahlam,day,SPEED UP,1.0,120,road clear
+seg_029,Ahlam,night,MAINTAIN,1.0,120,"path clear, but low visibility"
+seg_030,Ahlam,night,STOP,1.0,120,red light ahead
+seg_031,Ahlam,day,STOP,1.0,120,red light ahead
+seg_032,Ahlam,day,SPEED UP,0.542,120,road clear
+seg_033,Ahlam,night,STOP,1.0,120,red light ahead
+seg_034,Ahlam,night,STOP,1.0,121,"car in path, near"
+seg_035,Ahlam,night,MAINTAIN,0.6,120,car far ahead
+seg_036,Ahlam,day,STOP,1.0,120,"car in path, near"
+seg_037,Ahlam,day,STOP,1.0,121,red light ahead
+seg_038,Ahlam,night,MAINTAIN,0.517,120,"path clear, but low visibility"
+seg_039,Ahlam,day,SPEED UP,1.0,121,road clear
+seg_040,Ahlam,night,MAINTAIN,0.425,120,"path clear, but low visibility"
+seg_041,Ahlam,day,STOP,1.0,121,"car in path, near"
+seg_042,Ahlam,day,SPEED UP,0.617,120,road clear
+seg_043,Ahlam,night,MAINTAIN,0.475,120,"path clear, but low visibility"
+seg_044,Ahlam,night,MAINTAIN,0.901,121,car far ahead
+seg_045,Ahlam,day,STOP,0.767,120,"car in path, near"
+seg_046,Ahlam,day,SPEED UP,1.0,120,road clear
+seg_047,Ahlam,day,STOP,0.808,120,"pedestrian in path, mid"
+seg_048,Ahlam,night,STOP,0.5,120,"pedestrian in path, near"
+seg_049,Ahlam,night,MAINTAIN,0.76,121,car far ahead
+seg_050,Ahlam,night,STOP,1.0,120,"car in path, near"
+seg_051,Amna,day,SPEED UP,1.0,120,road clear
+seg_052,Amna,day,STOP,1.0,122,"car in path, near"
+seg_053,Amna,night,MAINTAIN,0.967,120,"path clear, but low visibility"
+seg_054,Amna,night,MAINTAIN,0.808,120,car far ahead
+seg_055,Amna,night,MAINTAIN,0.517,120,"path clear, but low visibility"
+seg_056,Amna,night,STOP,1.0,120,"car in path, near"
+seg_057,Amna,night,MAINTAIN,1.0,121,"path clear, but low visibility"
+seg_058,Amna,night,SLOW DOWN,1.0,120,"car far ahead, approaching fast"
+seg_059,Amna,night,MAINTAIN,1.0,120,"path clear, but low visibility"
+seg_060,Amna,day,STOP,1.0,121,red light ahead
+seg_061,Amna,night,SLOW DOWN,0.817,120,"car in path, medium distance"
+seg_062,Amna,night,STOP,1.0,120,red light ahead
+seg_063,Amna,day,MAINTAIN,0.333,120,"hazard has passed, checking the road"
+seg_064,Amna,day,SPEED UP,1.0,120,road clear
+seg_065,Amna,night,MAINTAIN,1.0,120,"path clear, but low visibility"
+seg_066,Amna,night,STOP,1.0,120,red light ahead
+seg_067,Amna,day,SLOW DOWN,0.567,120,"car far ahead, approaching fast"
+seg_068,Amna,day,SLOW DOWN,0.62,121,"car in path, medium distance"
+seg_069,Amna,day,MAINTAIN,0.9,120,car far ahead
+seg_070,Amna,day,STOP,0.633,120,"car in path, near"
+seg_071,Amna,day,STOP,0.967,121,red light ahead
+seg_072,Amna,day,STOP,0.678,121,"car in path, near"
+seg_073,Amna,night,SLOW DOWN,0.756,119,"car far ahead, approaching fast"
+seg_074,Amna,night,MAINTAIN,0.467,120,"path clear, but low visibility"
+seg_075,Amna,day,STOP,1.0,121,"car in path, near"
+seg_076,Fatir,day,STOP,1.0,121,"car in path, near"
+seg_077,Fatir,night,MAINTAIN,1.0,120,"path clear, but low visibility"
+seg_078,Fatir,day,STOP,1.0,121,"car in path, near"
+seg_079,Fatir,night,MAINTAIN,0.6,120,"path clear, but low visibility"
+seg_080,Fatir,day,MAINTAIN,0.617,120,car far ahead
+seg_081,Fatir,night,STOP,0.95,121,"car in path, near"
+seg_082,Fatir,night,STOP,1.0,120,red light ahead
+seg_083,Fatir,day,STOP,1.0,121,"car in path, near"
+seg_084,Fatir,night,SLOW DOWN,0.667,120,"car far ahead, approaching fast"
+seg_085,Fatir,day,MAINTAIN,0.925,120,car far ahead
+seg_086,Fatir,day,STOP,1.0,120,red light ahead
+seg_087,Fatir,night,MAINTAIN,0.55,120,"path clear, but low visibility"
+seg_088,Fatir,day,STOP,1.0,120,"car in path, near"
+seg_089,Fatir,day,SPEED UP,0.975,120,road clear
+seg_090,Fatir,day,SLOW DOWN,0.925,120,yellow light ahead
+seg_091,Fatir,day,STOP,1.0,121,red light ahead
+seg_092,Fatir,night,STOP,1.0,120,"car in path, near"
+seg_093,Fatir,night,STOP,1.0,120,"car in path, near"
+seg_094,Fatir,night,MAINTAIN,0.933,120,"path clear, but low visibility"
+seg_095,Fatir,day,MAINTAIN,0.683,120,pedestrian far ahead at the side
+seg_096,Fatir,night,STOP,1.0,120,red light ahead
+seg_097,Fatir,day,MAINTAIN,1.0,120,car far ahead
+seg_098,Fatir,day,SPEED UP,0.492,120,road clear
+seg_099,Fatir,night,STOP,1.0,120,"car in path, near"
+seg_100,Fatir,day,MAINTAIN,0.392,120,pedestrian far ahead at the side

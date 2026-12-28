@@ -1,0 +1,101 @@
+segment,member,light,system,share,frames,reason,advisory,note,correct
+seg_001,Zoya,night,STOP,1.0,120,red light ahead,STOP,Light turns red during the clip,True
+seg_002,Zoya,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_003,Zoya,day,SPEED UP,1.0,121,road clear,SLOW DOWN,Curving toward a yield sign with cross traffic,False
+seg_004,Zoya,day,SLOW DOWN,0.55,120,"car far ahead, approaching fast",SLOW DOWN,,True
+seg_005,Zoya,day,SPEED UP,1.0,120,road clear,SPEED UP,,True
+seg_006,Zoya,day,SPEED UP,1.0,120,road clear,MAINTAIN,Traffic well ahead,False
+seg_007,Zoya,day,STOP,0.667,120,"pedestrian in path, near",STOP,,True
+seg_008,Zoya,day,SLOW DOWN,1.0,121,"car in path, medium distance",SLOW DOWN,,True
+seg_009,Zoya,night,STOP,1.0,120,red light ahead,STOP,"Red light ahead, car appears stationary",True
+seg_010,Zoya,day,SLOW DOWN,0.617,120,"car far ahead, approaching fast",MAINTAIN,"Own lane clear, vehicle in left lane",False
+seg_011,Zoya,day,SPEED UP,0.517,120,road clear,SLOW DOWN,Oncoming car on narrow road for about half the clip,False
+seg_012,Zoya,night,STOP,1.0,121,red light ahead,STOP,,True
+seg_013,Zoya,day,STOP,1.0,120,red light ahead,STOP,,True
+seg_014,Zoya,day,STOP,1.0,120,red light ahead,STOP,,True
+seg_015,Zoya,day,STOP,1.0,121,red light ahead,STOP,,True
+seg_016,Zoya,day,SPEED UP,1.0,120,road clear,SLOW DOWN,Approaching a stop sign,False
+seg_017,Zoya,day,SLOW DOWN,0.893,121,yellow light ahead,STOP,,False
+seg_018,Zoya,night,STOP,0.417,120,"pedestrian in path, mid",SLOW DOWN,"Turning at night, people by the crossing",False
+seg_019,Zoya,day,MAINTAIN,0.483,120,car far ahead,SLOW DOWN,,False
+seg_020,Zoya,night,MAINTAIN,0.825,120,car far ahead,MAINTAIN,,True
+seg_021,Zoya,night,MAINTAIN,0.57,121,car far ahead,MAINTAIN,"Night, road empty but school zone",True
+seg_022,Zoya,day,STOP,1.0,121,red light ahead,STOP,,True
+seg_023,Zoya,day,MAINTAIN,0.95,120,car far ahead,SLOW DOWN,,False
+seg_024,Zoya,day,SLOW DOWN,0.719,121,yellow light ahead,STOP,,False
+seg_025,Zoya,night,STOP,1.0,121,"car in path, near",STOP,Red light with a stopped vehicle ahead,True
+seg_026,Ahlam,night,STOP,1.0,121,red light ahead,SLOW DOWN,,False
+seg_027,Ahlam,night,STOP,1.0,121,red light ahead,STOP,Stationary with red light,True
+seg_028,Ahlam,day,SPEED UP,1.0,120,road clear,MAINTAIN,,False
+seg_029,Ahlam,night,MAINTAIN,1.0,120,"path clear, but low visibility",MAINTAIN,,True
+seg_030,Ahlam,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_031,Ahlam,day,STOP,1.0,120,red light ahead,STOP,,True
+seg_032,Ahlam,day,SPEED UP,0.542,120,road clear,MAINTAIN,,False
+seg_033,Ahlam,night,STOP,1.0,120,red light ahead,STOP,"Red for most of the clip, turns green near the end",True
+seg_034,Ahlam,night,STOP,1.0,121,"car in path, near",STOP,,True
+seg_035,Ahlam,night,MAINTAIN,0.6,120,car far ahead,SLOW DOWN,Closing on a braking car at a red light,False
+seg_036,Ahlam,day,STOP,1.0,120,"car in path, near",STOP,,True
+seg_037,Ahlam,day,STOP,1.0,121,red light ahead,STOP,,True
+seg_038,Ahlam,night,MAINTAIN,0.517,120,"path clear, but low visibility",SLOW DOWN,,False
+seg_039,Ahlam,day,SPEED UP,1.0,121,road clear,STOP,"Car stationary at a lot exit, chain barrier and cross road ahead",False
+seg_040,Ahlam,night,MAINTAIN,0.425,120,"path clear, but low visibility",MAINTAIN,,True
+seg_041,Ahlam,day,STOP,1.0,121,"car in path, near",SLOW DOWN,,False
+seg_042,Ahlam,day,SPEED UP,0.617,120,road clear,SLOW DOWN,,False
+seg_043,Ahlam,night,MAINTAIN,0.475,120,"path clear, but low visibility",STOP,,False
+seg_044,Ahlam,night,MAINTAIN,0.901,121,car far ahead,SLOW DOWN,,False
+seg_045,Ahlam,day,STOP,0.767,120,"car in path, near",SLOW DOWN,,False
+seg_046,Ahlam,day,SPEED UP,1.0,120,road clear,STOP,Approaching a stop sign,False
+seg_047,Ahlam,day,STOP,0.808,120,"pedestrian in path, mid",SLOW DOWN,,False
+seg_048,Ahlam,night,STOP,0.5,120,"pedestrian in path, near",STOP,"Amber then red, people crossing",True
+seg_049,Ahlam,night,MAINTAIN,0.76,121,car far ahead,MAINTAIN,,True
+seg_050,Ahlam,night,STOP,1.0,120,"car in path, near",STOP,,True
+seg_051,Amna,day,SPEED UP,1.0,120,road clear,SLOW DOWN,,False
+seg_052,Amna,day,STOP,1.0,122,"car in path, near",STOP,,True
+seg_053,Amna,night,MAINTAIN,0.967,120,"path clear, but low visibility",SLOW DOWN,A car cuts in near the end of the clip,False
+seg_054,Amna,night,MAINTAIN,0.808,120,car far ahead,SLOW DOWN,,False
+seg_055,Amna,night,MAINTAIN,0.517,120,"path clear, but low visibility",MAINTAIN,"Night, lights green, little close by",True
+seg_056,Amna,night,STOP,1.0,120,"car in path, near",STOP,,True
+seg_057,Amna,night,MAINTAIN,1.0,121,"path clear, but low visibility",SLOW DOWN,,False
+seg_058,Amna,night,SLOW DOWN,1.0,120,"car far ahead, approaching fast",MAINTAIN,,False
+seg_059,Amna,night,MAINTAIN,1.0,120,"path clear, but low visibility",SLOW DOWN,,False
+seg_060,Amna,day,STOP,1.0,121,red light ahead,SLOW DOWN,,False
+seg_061,Amna,night,SLOW DOWN,0.817,120,"car in path, medium distance",SLOW DOWN,"Car ahead turning, fairly close at first",True
+seg_062,Amna,night,STOP,1.0,120,red light ahead,STOP,Red light ahead with queued traffic,True
+seg_063,Amna,day,MAINTAIN,0.333,120,"hazard has passed, checking the road",SLOW DOWN,,False
+seg_064,Amna,day,SPEED UP,1.0,120,road clear,MAINTAIN,"Clear road, stop sign far ahead",False
+seg_065,Amna,night,MAINTAIN,1.0,120,"path clear, but low visibility",MAINTAIN,"Dark road, traffic far ahead",True
+seg_066,Amna,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_067,Amna,day,SLOW DOWN,0.567,120,"car far ahead, approaching fast",SLOW DOWN,,True
+seg_068,Amna,day,SLOW DOWN,0.62,121,"car in path, medium distance",SLOW DOWN,,True
+seg_069,Amna,day,MAINTAIN,0.9,120,car far ahead,MAINTAIN,,True
+seg_070,Amna,day,STOP,0.633,120,"car in path, near",SLOW DOWN,,False
+seg_071,Amna,day,STOP,0.967,121,red light ahead,STOP,"Car stationary at a lot exit, chain barrier and cross road ahead",True
+seg_072,Amna,day,STOP,0.678,121,"car in path, near",SLOW DOWN,,False
+seg_073,Amna,night,SLOW DOWN,0.756,119,"car far ahead, approaching fast",MAINTAIN,,False
+seg_074,Amna,night,MAINTAIN,0.467,120,"path clear, but low visibility",STOP,Taxi close ahead at a red light,False
+seg_075,Amna,day,STOP,1.0,121,"car in path, near",STOP,Vehicle very close ahead at a stop sign,True
+seg_076,Fatir,day,STOP,1.0,121,"car in path, near",STOP,,True
+seg_077,Fatir,night,MAINTAIN,1.0,120,"path clear, but low visibility",MAINTAIN,"Dark road, traffic far ahead",True
+seg_078,Fatir,day,STOP,1.0,121,"car in path, near",STOP,Vehicle very close ahead,True
+seg_079,Fatir,night,MAINTAIN,0.6,120,"path clear, but low visibility",SLOW DOWN,"Snow reduces visibility, vehicles ahead",False
+seg_080,Fatir,day,MAINTAIN,0.617,120,car far ahead,SLOW DOWN,,False
+seg_081,Fatir,night,STOP,0.95,121,"car in path, near",SLOW DOWN,Lead vehicle close at first then moves away,False
+seg_082,Fatir,night,STOP,1.0,120,red light ahead,STOP,,True
+seg_083,Fatir,day,STOP,1.0,121,"car in path, near",STOP,Queued traffic close ahead,True
+seg_084,Fatir,night,SLOW DOWN,0.667,120,"car far ahead, approaching fast",MAINTAIN,,False
+seg_085,Fatir,day,MAINTAIN,0.925,120,car far ahead,SLOW DOWN,,False
+seg_086,Fatir,day,STOP,1.0,120,red light ahead,SLOW DOWN,,False
+seg_087,Fatir,night,MAINTAIN,0.55,120,"path clear, but low visibility",SLOW DOWN,"Night, snow on road",False
+seg_088,Fatir,day,STOP,1.0,120,"car in path, near",STOP,,True
+seg_089,Fatir,day,SPEED UP,0.975,120,road clear,SLOW DOWN,Following a vehicle at medium distance,False
+seg_090,Fatir,day,SLOW DOWN,0.925,120,yellow light ahead,STOP,Light colour unclear,False
+seg_091,Fatir,day,STOP,1.0,121,red light ahead,STOP,,True
+seg_092,Fatir,night,STOP,1.0,120,"car in path, near",STOP,,True
+seg_093,Fatir,night,STOP,1.0,120,"car in path, near",STOP,"Vehicle very close ahead, green light further on",True
+seg_094,Fatir,night,MAINTAIN,0.933,120,"path clear, but low visibility",SLOW DOWN,,False
+seg_095,Fatir,day,MAINTAIN,0.683,120,pedestrian far ahead at the side,SLOW DOWN,,False
+seg_096,Fatir,night,STOP,1.0,120,red light ahead,SLOW DOWN,Night intersection with a cyclist ahead,False
+seg_097,Fatir,day,MAINTAIN,1.0,120,car far ahead,SLOW DOWN,,False
+seg_098,Fatir,day,SPEED UP,0.492,120,road clear,SLOW DOWN,"Signals green, turning-arrow light and people at the corner",False
+seg_099,Fatir,night,STOP,1.0,120,"car in path, near",STOP,Vehicle very close ahead,True
+seg_100,Fatir,day,MAINTAIN,0.392,120,pedestrian far ahead at the side,SLOW DOWN,,False
