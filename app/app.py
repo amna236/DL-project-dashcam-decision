@@ -24,7 +24,7 @@ st.logo(str(APP / "static" / "mark.svg"), size="large")
 def media_url(file, name):
     """Serve a video through Streamlit's own media store, so the browser can seek in it."""
     from streamlit.runtime import get_instance
-    return get_instance().media_file_mgr.add(str(file), "video/mp4", name)
+    return get_instance().media_file_mgr.add(str(file), "video/mp4", name).lstrip("/")     # relative, because a web server can host the app under a sub-path
 
 
 def heading(title, text):
