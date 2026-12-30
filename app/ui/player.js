@@ -10,7 +10,7 @@ export default function ({data, parentElement, setTriggerValue}) {
     ? `<div class="board"><div class="holder" style="display:contents"></div><div class="act"></div><div class="why"></div></div><div class="seen"></div>`
     : `<div class="start"><div class="four">${Object.keys(SIGN).map(a => sign(a)).join("")}</div>
        <h2>What should the driver do?</h2><p class="muted">Run the analysis to see the advice for every moment of this clip, and the reason for it.</p>
-       <button class="go">Analyse ${D.seconds} seconds</button><p class="muted" style="font-size:13.5px">Takes about ${Math.round(D.seconds * 1.4)} seconds on the laptop GPU.</p></div>`;
+       <button class="go">Analyse ${D.seconds} seconds</button><p class="muted" style="font-size:13.5px">${D.wait}</p></div>`;
   root.innerHTML = `<div class="console"><div class="stage"><video src="${D.url}" muted playsinline loop preload="auto" ${on ? "" : "controls"} aria-label="${esc(D.name)}"></video><canvas></canvas></div>
     <div class="side">${side}</div>${on ? `
     <div class="deck"><div class="bar">
@@ -28,7 +28,7 @@ export default function ({data, parentElement, setTriggerValue}) {
       <div class="ticks">${[0, .25, .5, .75, 1].map(f => `<span>${(f * D.duration).toFixed(0)} s</span>`).join("")}</div><div class="head"></div></div></div>
     <div class="log"><div class="events"><h3>Changes of advice</h3><div class="scroll">${D.segments.map((s, i) => `<button class="ev" data-i="${i}">${sign(s.a)}<span>${s.s.toFixed(1)} s</span><b>${s.a}</b><span class="r">${esc(s.r)}</span><span class="muted d">for ${(s.e - s.s).toFixed(1)} s</span></button>`).join("")}</div></div>
       <div class="share"><h3>Share of the clip</h3>${D.share.map(([a, p]) => `<div class="sh">${sign(a)}<span>${a}</span><span>${Math.round(p * 100)}%</span><div><i style="width:${p * 100}%;background:${COLOR[a]}"></i></div></div>`).join("")}
-      <p class="speed muted">The system ran at ${D.fpsSystem} FPS, or ${D.fpsWall} FPS with video reading and drawing.</p></div></div>` : ""}</div>`;
+      <p class="speed muted">${D.note}The system ran at ${D.fpsSystem} FPS, or ${D.fpsWall} FPS with video reading and drawing.</p></div></div>` : ""}</div>`;
   const $ = s => root.querySelector(s), video = $("video"), canvas = $("canvas");
   if (!on) {
     $(".go").onclick = e => { e.target.disabled = true; e.target.textContent = "Analysing the clip"; root._send("analyse", Date.now()); };
@@ -75,5 +75,5 @@ export default function ({data, parentElement, setTriggerValue}) {
   line.onkeydown = e => { const d = {ArrowLeft: -.5, ArrowRight: .5}[e.key]; if (d) { e.preventDefault(); seek(video.currentTime + d); } if (e.key === " ") { e.preventDefault(); toggle(); } };
   const ro = new ResizeObserver(() => paint(true)); ro.observe(canvas);
   loop(); if (!matchMedia("(prefers-reduced-motion: reduce)").matches) video.play().catch(() => {});
-  root._stop = () => { cancelAnimationFrame(raf); ro.disconnect(); video.pause(); };
+  root._stop = () => { cancelAnimationFrame(raf); ro.disconnect(); video.onpause = null; video.pause(); };
 }
