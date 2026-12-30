@@ -1,14 +1,17 @@
 """Clips for the app: the library, trimming, thumbnails and running the advisory system on one clip."""
 import base64
+import json
 import subprocess
 import sys
 import tempfile
+import threading
 from pathlib import Path
 
 import cv2
 import numpy as np
 import pandas as pd
 import streamlit as st
+import torch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
@@ -16,6 +19,11 @@ from advisor import Advisor, run  # noqa: E402
 from rules import MAINTAIN, SLOW, SPEED, STOP, STOPPED  # noqa: E402
 
 ORDER = [STOP, SLOW, MAINTAIN, SPEED]
+GPU = torch.cuda.is_available()     # False on the free web server: demo clips then show results saved on the laptop
+SAVED = ROOT / "app" / "saved"      # made by scripts/save_demo_results.py
+if not GPU:
+    torch.set_num_threads(2)
+    cv2.setNumThreads(2)
 
 
 def library():
@@ -47,7 +55,8 @@ def trim(file, seconds):
     """First `seconds` of a video as an mp4 every browser can play."""
     import imageio_ffmpeg
     out = Path(tempfile.mkdtemp()) / "clip.mp4"
-    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(file), "-t", str(seconds), "-an", "-c:v", "libx264",
+    size = [] if GPU else ["-vf", "scale='min(1280,iw)':-2"]      # large videos are too slow without a GPU
+    subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-y", "-loglevel", "error", "-i", str(file), "-t", str(seconds), *size, "-an", "-c:v", "libx264",
                     "-pix_fmt", "yuv420p", "-preset", "veryfast", "-crf", "20", "-movflags", "+faststart", str(out)], check=True)
     return out
 
@@ -59,6 +68,12 @@ def load_advisor():
         advisor.step(np.zeros((720, 1280, 3), np.uint8))
     advisor.reset()
     return advisor
+
+
+@st.cache_resource(show_spinner=False)
+def one_at_a_time():
+    """The models follow one video at a time, so a second visitor has to wait."""
+    return threading.Lock()
 
 
 class Recorder:
@@ -96,7 +111,8 @@ def analyse(file, seconds, progress=None):
     clip = trim(file, seconds)
     out = Path(tempfile.mkdtemp()) / "annotated.mp4"
     recorder = Recorder(load_advisor())
-    rows, wall = run(clip, out, recorder, progress=progress)
+    with one_at_a_time():
+        rows, wall = run(clip, out, recorder, progress=progress)
     table = pd.DataFrame(rows)
     fps = (len(table) - 1) / table.time_s.iloc[-1]
     duration = len(table) / fps
@@ -106,3 +122,13 @@ def analyse(file, seconds, progress=None):
         "zones": recorder.zones.polygons(), "segments": segments(table.advisory, table.reason, table.time_s, duration),
         "share": [[a, float(share.get(a, 0))] for a in ORDER],
         "fpsSystem": round(1000 / (table.ms_model + table.ms_logic).mean()), "fpsWall": round(len(table) / wall)}}
+
+
+@st.cache_data(show_spinner=False)
+def saved(name):
+    """Result of a demo clip that was computed earlier on the laptop, or None."""
+    folder = SAVED / name
+    if not (folder / "panel.json").exists():
+        return None
+    return {"clip": ROOT / "app" / "samples" / f"{name}.mp4", "annotated": folder / "annotated.mp4", "table": pd.read_csv(folder / "frames.csv"),
+            "panel": json.loads((folder / "panel.json").read_text(encoding="utf-8"))}

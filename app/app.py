@@ -39,7 +39,10 @@ def review():
 
     with st.sidebar:
         library = st.container()
-        seconds = st.slider("Seconds to analyse", 5, 40, 20)
+        if clips.GPU:
+            seconds = st.slider("Seconds to analyse", 5, 40, 20)
+        else:
+            seconds = st.slider("Seconds to analyse in your own clip", 5, 10, 5)
         up = st.file_uploader("Add your own clip", type=["mp4", "mov", "avi", "mkv"])
         if up and STATE.get("upload_id") != up.file_id:
             file = Path(tempfile.mkdtemp()) / ("upload" + Path(up.name).suffix.lower())
@@ -53,21 +56,27 @@ def review():
         if STATE.get("clip") not in found:
             STATE.clip = next(iter(found))
 
+    def stored(name):
+        return None if clips.GPU or found[name]["light"] == "Yours" else clips.saved(name)
+
     def pick():
         STATE.clip = STATE.library.pick or STATE.clip
 
     with library:
         panels.library(key="library", on_pick_change=pick, data={"selected": STATE.clip, "clips": [
-            {"id": k, "name": c["name"], "light": c["light"], "poster": clips.poster(c["file"]), "done": (k, seconds) in results}
+            {"id": k, "name": c["name"], "light": c["light"], "poster": clips.poster(c["file"]), "done": (k, seconds) in results or stored(k) is not None}
             for k, c in found.items()]})
 
     clip, key = found[STATE.clip], (STATE.clip, seconds)
-    done = results.get(key)
+    done = results.get(key) or stored(STATE.clip)
     heading(clip["name"], "Play the clip, drag the timeline or choose a change of advice to jump to it." if done else
             "Choose a clip in the sidebar, then run the analysis.")
     slot = st.empty()
 
-    data = {"token": f"{key}{bool(done)}", "name": clip["name"], "seconds": seconds, "analysed": bool(done)}
+    data = {"token": f"{key}{bool(done)}", "name": clip["name"], "seconds": seconds, "analysed": bool(done),
+            "wait": f"Takes about {round(seconds * 1.4)} seconds on the laptop GPU." if clips.GPU else
+                    "This website has no GPU, so it can take a few minutes. If someone else is analysing a clip, yours starts after it.",
+            "note": "Computed earlier on our laptop GPU, not on this website. " if stored(STATE.clip) else ""}
     try:
         shown = done["clip"] if done else clip["file"] if clip["light"] != "Yours" else clips.trim(clip["file"], seconds)
     except Exception:
@@ -96,7 +105,8 @@ def pipeline():
     light = pd.read_csv(REPORTS / "w4_light_color.csv").query("split == 'test'").set_index("method").accuracy_lit_14px
     panels.pipeline(key="pipeline", data=data | {"image": "app/static/walkthrough.jpg", "lightCnn": f"{light['CNN']:.0%}", "lightRule": f"{light['HSV rule']:.0%}"})
     st.markdown("**Limits.** This is a simulation that gives advice only. It can miss small or poorly lit objects, and it is more "
-                "cautious than a person: it often says SLOW DOWN where people said MAINTAIN or SPEED UP. Videos are processed on this computer.")
+                "cautious than a person: it often says SLOW DOWN where people said MAINTAIN or SPEED UP. " + ("Videos are processed on this computer." if clips.GPU else
+                "Uploaded videos are processed on the web server and stay there until the app restarts, so do not upload private videos."))
 
 
 # ------------------------------------------------------------------ page 3

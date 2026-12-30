@@ -1,0 +1,11 @@
+# For the web version on Streamlit Community Cloud (Linux, Python 3.12, no GPU).
+# To run the project on your own computer use ../requirements.txt
+numpy==2.4.6
+pandas==3.0.5
+opencv-python==5.1.0.95
+torch @ https://download.pytorch.org/whl/cpu/torch-2.14.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl
+torchvision @ https://download.pytorch.org/whl/cpu/torchvision-0.29.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl
+ultralytics==8.4.250
+streamlit==1.62.0
+imageio-ffmpeg==0.8.2
+lap==0.5.14

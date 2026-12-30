@@ -160,7 +160,7 @@ None was clearly better. Over rounds 4 and 5 the guide rules were right on 93 of
 **Run the app and the evaluation**
 ```
 python src/light_classifier.py prepare               # then: train, test
-streamlit run app/app.py                             # uses the trained models in models/
+streamlit run app/app.py --server.address localhost  # uses the trained models in models/
 python scripts/download_bdd_videos.py 50 43 bdd_test2 bdd_test
 python src/segments_round2.py                        # cuts the segments to label
 python src/run_videos.py round2
@@ -169,6 +169,9 @@ python src/eval_advisory.py score round2             # after the labels are in d
 python src/rules_summary.py                          # all four tests of the rules
 ```
 Videos and label files are not stored in this repository. The frozen rules are recorded in `reports/round2/`. The frozen code and results of the other versions are in `reports/round3/`, `reports/round4/` and `reports/round5/`.
+
+## Web version
+The app can also run on Streamlit Community Cloud, which has no GPU. There the four demo clips show results that were computed earlier on our laptop (`app/saved/`, made by `scripts/save_demo_results.py`), and an uploaded clip is analysed live but slowly, up to 10 seconds of it. `app/requirements.txt` and `packages.txt` are for this server. The speed of 26.9 FPS was measured on the laptop GPU.
 
 ## Folders
 | Folder | Purpose |
